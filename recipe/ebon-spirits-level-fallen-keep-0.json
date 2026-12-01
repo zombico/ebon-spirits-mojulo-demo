@@ -38,7 +38,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 1491567836
+      "seed": 1051143560
     }
   },
   "program": {
@@ -686,6 +686,137 @@
         ]
       }
     ]
+  },
+  "audio": {
+    "sfx": {
+      "sheet": {
+        "style": "realistic",
+        "slots": {
+          "step": "step-concrete",
+          "jump": "jump",
+          "land": "land",
+          "dodge": "dodge",
+          "swing": "blade-swing",
+          "strike": "blade-hit"
+        },
+        "on": {
+          "door": "latch"
+        },
+        "steps": {
+          "gain": 0.15
+        },
+        "mix": {
+          "space": "open"
+        },
+        "moves": {
+          "swing": {
+            "sword": {
+              "light": "blade-swing",
+              "heavy": "blunt-swing",
+              "finisher": "blunt-swing"
+            }
+          },
+          "hit": {
+            "sword": {
+              "light": "blade-hit",
+              "heavy": "blade-hit",
+              "finisher": "knockout-blow"
+            }
+          },
+          "block": "block",
+          "parry": "blade-clash",
+          "break": "wood-break",
+          "draw": "bow-draw",
+          "loose": "bow-shot",
+          "arrow": "arrow-target",
+          "felled": "down",
+          "cycle": "weapon-switch",
+          "foeSwing": "blade-swing",
+          "hurt": "flesh-impact"
+        },
+        "foes": {
+          "orc": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "orc-archer": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "wight": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "dark-knight": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "svothrir": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "volgoth": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "caillus": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "horthval": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "hokkori": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "nekros": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "steelhead": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "morguis": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          }
+        }
+      }
+    },
+    "soundtrack": {
+      "score": {
+        "mood": "tension",
+        "game": 1134348833
+      }
+    },
+    "combat": {
+      "score": {
+        "mood": "battle",
+        "game": 1134348833
+      }
+    },
+    "boss": {
+      "score": {
+        "mood": "boss",
+        "game": 1134348833
+      }
+    },
+    "bossVar": "__wg_tasks_s3"
   },
   "props": [
     {

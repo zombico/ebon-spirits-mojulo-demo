@@ -30,6 +30,13 @@ Walk the rooms in any order: a room passed by never keeps its Praetor away.
 A gamepad works too. Every blow and every roll spends the one stamina pool, and the shield's guard draws on it too. A shrine refills
 your health and your flasks, and a death sends you back to the last one.
 
+## Sound
+
+Steel and stone: every cut swings and lands by its weight, the shield blocks and parries, the foes shout, grunt and
+fall, and the halls are stone underfoot. An orchestral score: each level its own piece (the keep's tension, the barrow's
+sorrow, the deep hall's night), the battle when a room seals, and the Praetor's own when his arena does. The browser
+starts the sound on your first click or key.
+
 ## Notes
 
 - It needs a real GPU: it is a 3D game in the browser (three.js), loading about 30 MB per level.

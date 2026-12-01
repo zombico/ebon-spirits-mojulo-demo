@@ -5,7 +5,7 @@ A standalone playable game exported from [mojulo](https://github.com/zombico/moj
 ## Provenance
 
 - game ref: `ebon-spirits-game`
-- manifest sha256/16: `540400ffe4a1c0a7`
+- manifest sha256/16: `a599d1d9ef07d9a3`
 - levels: 3 minted level worlds (one `recipe/<ref>.json` each)
 
 ## How to play
@@ -36,6 +36,6 @@ same game, byte-for-byte where it matters.
 ## Files
 
 - `game.html` — 435 KB
-- `recipe/` — 4 files, 164 KB
-- `assets/` — 18 files, 59 MB
-- `levels/` — 3 files, 22 MB
+- `recipe/` — 4 files, 174 KB
+- `assets/` — 21 files, 72 MB
+- `levels/` — 3 files, 23 MB

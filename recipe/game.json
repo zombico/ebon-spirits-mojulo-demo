@@ -44,6 +44,11 @@
       }
     }
   ],
+  "music": {
+    "victory": "ebon-spirits-cue-victory",
+    "defeat": "ebon-spirits-cue-defeat",
+    "menu": "ebon-spirits-cue-menu"
+  },
   "theme": {
     "bg": "#08101a",
     "panel": "#0e1926",
