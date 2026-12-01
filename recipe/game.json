@@ -1,0 +1,126 @@
+{
+  "kind": "game",
+  "title": "Ebon Spirits",
+  "store": {
+    "slices": [
+      {
+        "name": "hero",
+        "kind": "character",
+        "init": {
+          "stats": {
+            "hp": 100,
+            "power": 10,
+            "guard": 5
+          }
+        }
+      },
+      {
+        "name": "gear",
+        "kind": "inventory"
+      },
+      {
+        "name": "campaign",
+        "kind": "progression"
+      }
+    ]
+  },
+  "levels": [
+    {
+      "title": "The Fallen Keep",
+      "ref": "ebon-spirits-level-fallen-keep-0"
+    },
+    {
+      "title": "The Barrow",
+      "ref": "ebon-spirits-level-barrow-0",
+      "gate": {
+        "completed": "ebon-spirits-level-fallen-keep-0"
+      }
+    },
+    {
+      "title": "The Deep Hall",
+      "ref": "ebon-spirits-level-deep-hall-0",
+      "gate": {
+        "completed": "ebon-spirits-level-barrow-0"
+      }
+    }
+  ],
+  "theme": {
+    "bg": "#08101a",
+    "panel": "#0e1926",
+    "line": "#2d415a",
+    "ink": "#fdefe0",
+    "accent": "#8eab53",
+    "accent2": "#b7b5fc"
+  },
+  "shell": "play",
+  "front": {
+    "layout": "left",
+    "tagline": "Three Praetors hold the land. One knight goes to meet them.",
+    "press": true,
+    "menu": [
+      "continue",
+      "play",
+      "levels",
+      "options",
+      "credits"
+    ],
+    "credits": {
+      "roll": [
+        {
+          "role": "Made with",
+          "names": [
+            "mojulo"
+          ]
+        }
+      ]
+    },
+    "end": {
+      "text": "The three Praetors who teach are fallen. Five more wait in the dark."
+    }
+  },
+  "ui": {
+    "theme": {
+      "name": "Ebon Spirits's look",
+      "from": {
+        "name": "Ebon",
+        "title": "rise",
+        "tokens": {
+          "ink": "#e4dac4",
+          "panel": "#0b0a08",
+          "line": "#6a5a3c",
+          "accent": "#c9a64a",
+          "accent2": "#7d6f55",
+          "mid": "#9a8f7a",
+          "harm": "#e0603a",
+          "hp": "#9c2418",
+          "stamina": "#5f7f3c",
+          "mp": "#3f5f8f",
+          "xp": "#c9a64a",
+          "shield": "#a89f8a",
+          "boss": "#8a1c12"
+        },
+        "frame": "hairline",
+        "corner": "square",
+        "plate": "gradient",
+        "focus": "glow",
+        "motion": "ease",
+        "fills": "solid",
+        "case": "upper",
+        "halo": "shadow",
+        "transition": "fade",
+        "backdrop": "dim",
+        "material": "none",
+        "overlay": "vignette",
+        "stage": "none",
+        "icons": "line",
+        "ornaments": [
+          "ticks"
+        ],
+        "hud": "bare",
+        "sounds": "crypt",
+        "from": "grim"
+      }
+    }
+  },
+  "contractVersion": 1
+}

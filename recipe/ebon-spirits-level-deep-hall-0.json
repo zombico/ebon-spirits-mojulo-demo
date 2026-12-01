@@ -1,0 +1,2381 @@
+{
+  "kind": "stage",
+  "geocube": {
+    "from": "gothic-night",
+    "era": "gen-7",
+    "inside": {
+      "bones": "deep-forge"
+    },
+    "palette": {
+      "intent": "a hold cut in black rock lit by its own fires",
+      "key": "low",
+      "heat": 0.6,
+      "weight": 0.65,
+      "activity": -0.3,
+      "scheme": "mono-accent",
+      "hues": {
+        "rock": 22,
+        "ground": 36,
+        "soil": 28,
+        "made": 24,
+        "sky": 18
+      },
+      "lock": {
+        "accent": "#a8401c"
+      },
+      "seed": 440475923
+    },
+    "light": {
+      "shade": 0.26
+    }
+  },
+  "program": {
+    "use": "deep-hall",
+    "seed": 9235,
+    "rooms": {
+      "throne": {
+        "w": 32,
+        "d": 32,
+        "h": 16
+      }
+    },
+    "civilization": "timber-hall"
+  },
+  "level": {
+    "mechanics": [
+      {
+        "kind": "wave-gauntlet",
+        "id": "tasks",
+        "arenas": [
+          {
+            "waves": [
+              {
+                "foes": [
+                  {
+                    "id": "foe-orc-t1f1",
+                    "at": [
+                      11,
+                      8.5,
+                      0
+                    ]
+                  }
+                ]
+              }
+            ],
+            "enter": {
+              "at": [
+                11,
+                7,
+                0
+              ],
+              "radius": 3.5
+            },
+            "seals": [
+              {
+                "at": [
+                  11,
+                  14,
+                  0
+                ],
+                "radius": 1.4,
+                "back": [
+                  11,
+                  11.6,
+                  0
+                ]
+              }
+            ],
+            "start": [
+              11,
+              2.4,
+              0
+            ],
+            "gate": {
+              "color": "#c2642e"
+            }
+          },
+          {
+            "waves": [
+              {
+                "foes": [
+                  {
+                    "id": "foe-orc-t2f1",
+                    "at": [
+                      15.714,
+                      29.338,
+                      0
+                    ]
+                  },
+                  {
+                    "id": "foe-orc-t2f2",
+                    "at": [
+                      11.5,
+                      31.2,
+                      0
+                    ]
+                  }
+                ]
+              },
+              {
+                "foes": [
+                  {
+                    "id": "foe-orc-t2f3",
+                    "at": [
+                      15.714,
+                      29.338,
+                      0
+                    ]
+                  },
+                  {
+                    "id": "foe-wight-t2f1",
+                    "at": [
+                      11.5,
+                      31.2,
+                      0
+                    ]
+                  }
+                ]
+              }
+            ],
+            "enter": {
+              "at": [
+                11.5,
+                25.5,
+                0
+              ],
+              "radius": 4.4
+            },
+            "seals": [
+              {
+                "at": [
+                  11,
+                  14,
+                  0
+                ],
+                "radius": 1.4,
+                "back": [
+                  11.104,
+                  16.398,
+                  0
+                ]
+              },
+              {
+                "at": [
+                  12,
+                  37,
+                  0
+                ],
+                "radius": 1.4,
+                "back": [
+                  11.896,
+                  34.602,
+                  0
+                ]
+              }
+            ],
+            "start": [
+              11.104,
+              16.398,
+              0
+            ],
+            "gate": {
+              "color": "#c2642e"
+            }
+          },
+          {
+            "waves": [
+              {
+                "foes": [
+                  {
+                    "id": "foe-orc-t3f1",
+                    "at": [
+                      12,
+                      51,
+                      0
+                    ]
+                  },
+                  {
+                    "id": "foe-orc-archer-t3f1",
+                    "at": [
+                      17.5,
+                      49.25,
+                      2.4
+                    ]
+                  }
+                ]
+              },
+              {
+                "foes": [
+                  {
+                    "id": "foe-orc-archer-t3f2",
+                    "at": [
+                      17.5,
+                      49.25,
+                      2.4
+                    ]
+                  },
+                  {
+                    "id": "foe-orc-archer-t3f3",
+                    "at": [
+                      6.5,
+                      49.25,
+                      2.4
+                    ]
+                  }
+                ]
+              }
+            ],
+            "enter": {
+              "at": [
+                12,
+                55.1,
+                0
+              ],
+              "radius": 3
+            },
+            "seals": [
+              {
+                "at": [
+                  12,
+                  37,
+                  0
+                ],
+                "radius": 1.4,
+                "back": [
+                  12,
+                  39.4,
+                  0
+                ]
+              },
+              {
+                "at": [
+                  20,
+                  50.5,
+                  0
+                ],
+                "radius": 1.4,
+                "back": [
+                  17.6,
+                  50.5,
+                  0
+                ]
+              }
+            ],
+            "start": [
+              12,
+              39.4,
+              0
+            ],
+            "gate": {
+              "color": "#c2642e"
+            }
+          },
+          {
+            "waves": [
+              {
+                "foes": [
+                  {
+                    "id": "foe-volgoth-t5f1",
+                    "at": [
+                      39,
+                      26,
+                      0
+                    ]
+                  }
+                ]
+              }
+            ],
+            "enter": {
+              "at": [
+                39,
+                31,
+                0
+              ],
+              "radius": 5.9
+            },
+            "seals": [
+              {
+                "at": [
+                  26,
+                  46,
+                  0
+                ],
+                "radius": 1.4,
+                "back": [
+                  27.513,
+                  44.137,
+                  0
+                ]
+              }
+            ],
+            "start": [
+              27.513,
+              44.137,
+              0
+            ],
+            "gate": {
+              "color": "#c2642e"
+            }
+          }
+        ],
+        "hits": 10,
+        "checkpoint": 1,
+        "rests": [
+          {
+            "at": [
+              24.5,
+              50.5,
+              0
+            ],
+            "arena": 3
+          }
+        ],
+        "flask": {
+          "heal": 0.4,
+          "charges": 3
+        },
+        "audit": {
+          "kind": "walkto",
+          "via": [
+            [
+              11,
+              2.4,
+              0
+            ],
+            [
+              11,
+              7,
+              0
+            ],
+            [
+              11.104,
+              16.398,
+              0
+            ],
+            [
+              11.5,
+              25.5,
+              0
+            ],
+            [
+              12,
+              39.4,
+              0
+            ],
+            [
+              12,
+              55.1,
+              0
+            ],
+            [
+              24.5,
+              50.5,
+              0
+            ],
+            [
+              27.513,
+              44.137,
+              0
+            ]
+          ],
+          "target": [
+            39,
+            31,
+            0
+          ]
+        }
+      }
+    ],
+    "exit": false
+  },
+  "plot": {
+    "gate": {
+      "torches": 5,
+      "key": 2.5,
+      "vary": 0.9,
+      "lead": 1.6
+    },
+    "hall": {
+      "torches": 5,
+      "key": 2.5,
+      "vary": 0.9,
+      "lead": 1.6
+    },
+    "bridge": {
+      "torches": 3,
+      "key": 1.5,
+      "vary": 1,
+      "lead": 2
+    },
+    "shrine": {
+      "torches": 2,
+      "key": 1.5,
+      "vary": 0.5,
+      "lead": 1.2
+    },
+    "throne": {
+      "torches": 0,
+      "key": 4,
+      "vary": 0.8,
+      "lead": 2,
+      "pit": {
+        "rows": 4,
+        "rise": 1.25,
+        "step": 1.1,
+        "braziers": 10,
+        "colonnade": true,
+        "sand": "#d2b484",
+        "stone": "#8a7c6c"
+      },
+      "focus": "gate"
+    }
+  },
+  "atmosphere": {
+    "fog": 0.85,
+    "dust": 0.55
+  },
+  "fire": {
+    "embers": true,
+    "smoke": true,
+    "light": 1.2
+  },
+  "grade": {
+    "saturation": 1.05,
+    "warmth": 0.3,
+    "vignette": 0.5,
+    "exposure": 0.15
+  },
+  "title": "Ebon Spirits · deep-hall",
+  "play": {
+    "stats": {
+      "holders": [
+        "hero"
+      ],
+      "stats": [
+        {
+          "id": "hp",
+          "base": 100,
+          "min": 1
+        },
+        {
+          "id": "power",
+          "base": 10,
+          "min": 0
+        },
+        {
+          "id": "guard",
+          "base": 5,
+          "min": 0
+        }
+      ],
+      "resources": [
+        {
+          "id": "points",
+          "start": 0
+        }
+      ],
+      "level": {
+        "start": 1,
+        "max": 2,
+        "xp": {
+          "base": 100,
+          "growth": 1.5
+        },
+        "each": {
+          "raise": {
+            "hp": 10,
+            "power": 1
+          },
+          "grant": {
+            "points": 1
+          }
+        }
+      },
+      "bodies": {
+        "hpMax": "hp",
+        "power": "power"
+      }
+    },
+    "ui": {
+      "ask": {},
+      "seed": 1790871462,
+      "guide": {
+        "register": 0,
+        "stop": "modern",
+        "dials": {
+          "type": "system",
+          "frame": "none",
+          "plate": "clear",
+          "surface": "overlay",
+          "layout": "fluid",
+          "motion": "ease",
+          "sound": "silent",
+          "cursor": "system",
+          "light": "unlit"
+        },
+        "font": "system",
+        "tokens": {
+          "accent": "#5fb0ff",
+          "accent2": "#e8b96a",
+          "ink": "#ffffff",
+          "bg": "#0b1220",
+          "panel": "#0c101a",
+          "line": "#2a3b58"
+        },
+        "border": null,
+        "pixel": 0,
+        "pace": "scan",
+        "sources": {
+          "register": "default",
+          "tokens": "default",
+          "dials": {
+            "type": "register",
+            "frame": "register",
+            "plate": "register",
+            "surface": "register",
+            "layout": "register",
+            "motion": "register",
+            "sound": "register",
+            "cursor": "register",
+            "light": "register"
+          },
+          "font": "register",
+          "border": "default",
+          "pixel": "default",
+          "pace": "default"
+        }
+      },
+      "motion": {
+        "snap": 2,
+        "punch": 7,
+        "roll": 28,
+        "shake": 14,
+        "pulse": 40,
+        "hold-fade": 68,
+        "slide": 13,
+        "sway": 81
+      },
+      "status": {
+        "guide": "proposed",
+        "motion": "proposed",
+        "parts": "proposed",
+        "layout": "proposed",
+        "wireframes": "proposed"
+      }
+    },
+    "parts": [
+      {
+        "part": "readout",
+        "id": "hp",
+        "variant": "bar",
+        "bind": {
+          "from": "body",
+          "field": "hp"
+        },
+        "at": "bottom-left",
+        "label": "HP",
+        "max": "hero.hp",
+        "color": "harm"
+      }
+    ],
+    "cues": [
+      {
+        "id": "level-up",
+        "when": {
+          "levelled": "hero"
+        },
+        "then": {
+          "say": "Level up",
+          "as": "banner"
+        }
+      },
+      {
+        "id": "open-status",
+        "when": {
+          "on": "status"
+        },
+        "then": {
+          "open": "status"
+        }
+      }
+    ],
+    "menus": [
+      {
+        "id": "status",
+        "kind": "list",
+        "title": "Status",
+        "rows": [
+          {
+            "label": "hp",
+            "var": "hero.hp"
+          },
+          {
+            "label": "power",
+            "var": "hero.power"
+          },
+          {
+            "label": "guard",
+            "var": "hero.guard"
+          },
+          {
+            "label": "points",
+            "var": "hero.points"
+          },
+          {
+            "label": "level",
+            "var": "hero.level"
+          }
+        ]
+      }
+    ]
+  },
+  "props": [
+    {
+      "id": "gate/fight/cover-1a",
+      "kind": "barrier",
+      "room": "gate",
+      "at": [
+        16,
+        7
+      ],
+      "facing": "+x"
+    },
+    {
+      "id": "gate/fight/cover-1b",
+      "kind": "barrier",
+      "room": "gate",
+      "at": [
+        6,
+        7
+      ],
+      "facing": "+x"
+    },
+    {
+      "id": "hall/fight/pillar-1a",
+      "kind": "pillar",
+      "room": "hall",
+      "at": [
+        17.4,
+        23.08
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "hall/fight/pillar-1b",
+      "kind": "pillar",
+      "room": "hall",
+      "at": [
+        5.6,
+        23.08
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "hall/fight/urn-1a",
+      "kind": "urn",
+      "room": "hall",
+      "at": [
+        21,
+        20
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "hall/fight/urn-1b",
+      "kind": "urn",
+      "room": "hall",
+      "at": [
+        2,
+        20
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "hall/fight/urn-2a",
+      "kind": "urn",
+      "room": "hall",
+      "at": [
+        21,
+        31
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "hall/fight/urn-2b",
+      "kind": "urn",
+      "room": "hall",
+      "at": [
+        2,
+        31
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "hall/fight/font",
+      "kind": "font",
+      "room": "hall",
+      "at": [
+        20.1,
+        34.1
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "bridge/fight/perch-1a",
+      "kind": "perch",
+      "room": "bridge",
+      "at": [
+        17.5,
+        49.25
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "bridge/fight/perch-1b",
+      "kind": "perch",
+      "room": "bridge",
+      "at": [
+        6.5,
+        49.25
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "bridge/fight/perch-2a",
+      "kind": "perch",
+      "room": "bridge",
+      "at": [
+        17.5,
+        53.625
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "bridge/fight/perch-2b",
+      "kind": "perch",
+      "room": "bridge",
+      "at": [
+        6.5,
+        53.625
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "bridge/fight/cover-1a",
+      "kind": "barrier",
+      "room": "bridge",
+      "at": [
+        14.885,
+        49.1
+      ],
+      "facing": "+x"
+    },
+    {
+      "id": "bridge/fight/cover-1b",
+      "kind": "barrier",
+      "room": "bridge",
+      "at": [
+        9.115,
+        49.1
+      ],
+      "facing": "+x"
+    },
+    {
+      "id": "shrine/rest",
+      "kind": "font",
+      "room": "shrine",
+      "at": [
+        24.5,
+        50.5
+      ],
+      "facing": "+y"
+    }
+  ],
+  "figures": {
+    "hero": {
+      "heroRef": "ebon-spirits-hero-equipped",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "jog",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "jog",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop"
+      }
+    },
+    "foe-orc": {
+      "heroRef": "ebon-spirits-foes-orc",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Walk_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp",
+        "swing_neutral": "cross",
+        "swing_forward": "cross"
+      }
+    },
+    "foe-wight": {
+      "heroRef": "ebon-spirits-foes-wight",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Walk_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp",
+        "swing_neutral": "cross",
+        "swing_forward": "cross"
+      }
+    },
+    "foe-orc-archer": {
+      "heroRef": "ebon-spirits-foes-orc-archer",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Walk_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp",
+        "swing_neutral": "jab",
+        "swing_forward": "jab"
+      }
+    },
+    "foe-volgoth-t5f1": {
+      "heroRef": "ebon-spirits-foes-volgoth",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Walk_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "idle": "stance",
+        "walk": "walk",
+        "forward": "walk",
+        "strafe": "walk",
+        "turn": "walk"
+      }
+    }
+  },
+  "entities": [
+    {
+      "id": "hero",
+      "pilotable": true,
+      "rule": {
+        "type": "platform",
+        "speed": 4.2,
+        "walkSpeed": 1.6,
+        "walkStride": 2,
+        "turn": 2.6,
+        "jumpSpeed": 3.2139,
+        "jumpWindup": 0.1417,
+        "stride": 1.72,
+        "eye": 0,
+        "collideRadius": 0.3,
+        "collideHeight": 1.7,
+        "step": 0.3,
+        "strikeContact": [
+          0.4091,
+          0.5
+        ],
+        "stomp": {
+          "low": 0.6,
+          "high": 1.806,
+          "blow": 20,
+          "mercy": 1
+        },
+        "accel": 9,
+        "decel": 13,
+        "faceRate": 12.5664,
+        "stamina": true,
+        "boostSpeed": 6.2,
+        "boostMax": 8,
+        "boostRegen": 3.6364,
+        "overheatRegen": 2.6667,
+        "boostUnlockFrac": 0.3,
+        "boostDelay": 0.5,
+        "boostGuardRegen": 0.2,
+        "dodge": true,
+        "dodgeDur": 0.6667,
+        "dodgeSpeed": 4.8,
+        "dodgeBoostCost": 1.6,
+        "dodgeOverheat": false,
+        "dodgeCooldown": 0.2,
+        "dodgeIframes": [
+          0.05,
+          0.65
+        ],
+        "gravity": 9.81,
+        "fallGravity": 9.81,
+        "maxFall": 30,
+        "coyote": 0.05,
+        "buffer": 0.1,
+        "airControl": 0.1,
+        "noJump": true,
+        "jumpCut": 3.2139,
+        "combo": 1,
+        "hitstop": {
+          "base": 3,
+          "perMs": 1.5,
+          "max": 9
+        },
+        "flask": {
+          "charges": 3,
+          "heal": 0.4,
+          "drink": 1.1,
+          "at": 0.6667,
+          "walk": 0.3
+        },
+        "guard": {
+          "move": 0.35,
+          "push": 1.4,
+          "stun": 0.2667,
+          "parry": 0.2,
+          "riposte": 1,
+          "stamina": {
+            "shared": true,
+            "cost": 2,
+            "break": 0.8333
+          }
+        },
+        "weapons": [
+          {
+            "id": "sword",
+            "name": "Sword and shield",
+            "figure": "drawn",
+            "guard": {
+              "clip": "mv_guard_sword",
+              "pose": "shield",
+              "prop": "shield"
+            },
+            "moveset": {
+              "moves": {
+                "cut-1": {
+                  "clip": "mv_sword_cut-1",
+                  "swing": "neutral",
+                  "role": "opener",
+                  "dur": 0.7333,
+                  "contact": [
+                    0.41,
+                    0.5
+                  ],
+                  "cancel": 0.7727,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.3,
+                    "wait": 0.1364
+                  },
+                  "damage": 1,
+                  "stamina": 18,
+                  "poise": 14
+                },
+                "cut-2": {
+                  "clip": "mv_sword_cut-2",
+                  "swing": "left",
+                  "role": "filler",
+                  "dur": 0.7667,
+                  "contact": [
+                    0.41,
+                    0.5
+                  ],
+                  "cancel": 0.7826,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.3,
+                    "wait": 0.1304
+                  },
+                  "damage": 1.1,
+                  "stamina": 18,
+                  "poise": 14
+                },
+                "cut-3": {
+                  "clip": "mv_sword_cut-3",
+                  "swing": "right",
+                  "role": "finisher",
+                  "dur": 0.8667,
+                  "contact": [
+                    0.42,
+                    0.5
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.4,
+                    "wait": 0.1154
+                  },
+                  "damage": 1.3,
+                  "impact": 2,
+                  "stamina": 20,
+                  "poise": 18
+                },
+                "overhead": {
+                  "clip": "mv_sword_overhead",
+                  "swing": "back",
+                  "role": "opener",
+                  "dur": 1.3,
+                  "contact": [
+                    0.4,
+                    0.46
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.5,
+                    "wait": 0.0769
+                  },
+                  "damage": 2.4,
+                  "impact": 3.5,
+                  "topple": true,
+                  "cooldown": 0.3333,
+                  "stamina": 32,
+                  "poise": 32
+                },
+                "thrust": {
+                  "clip": "mv_sword_thrust",
+                  "swing": "forward",
+                  "role": "opener",
+                  "dur": 0.9333,
+                  "contact": [
+                    0.43,
+                    0.5
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.6,
+                    "wait": 0.1071
+                  },
+                  "damage": 1.6,
+                  "impact": 1.5,
+                  "cooldown": 0.5,
+                  "stamina": 24,
+                  "poise": 20
+                }
+              },
+              "tree": {
+                "L": {
+                  "move": "cut-1",
+                  "depth": 1,
+                  "combos": [
+                    "three-cuts"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "cut-2",
+                      "depth": 2,
+                      "combos": [
+                        "three-cuts"
+                      ],
+                      "next": {
+                        "L": {
+                          "move": "cut-3",
+                          "depth": 3,
+                          "combos": [
+                            "three-cuts"
+                          ],
+                          "ends": [
+                            "three-cuts"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                },
+                "H": {
+                  "move": "overhead",
+                  "depth": 1,
+                  "combos": [
+                    "overhead"
+                  ],
+                  "ends": [
+                    "overhead"
+                  ]
+                },
+                "bH": {
+                  "move": "thrust",
+                  "depth": 1,
+                  "combos": [
+                    "thrust"
+                  ],
+                  "ends": [
+                    "thrust"
+                  ]
+                }
+              },
+              "ready": "mv_sword_ready",
+              "buffer": 0.2667,
+              "late": 0.2,
+              "pause": [
+                0.3333,
+                1
+              ],
+              "blend": 0.1,
+              "rest": 0.6667,
+              "stamina": true,
+              "poise": true
+            }
+          }
+        ],
+        "moveset": {
+          "moves": {
+            "cut-1": {
+              "clip": "mv_sword_cut-1",
+              "swing": "neutral",
+              "role": "opener",
+              "dur": 0.7333,
+              "contact": [
+                0.41,
+                0.5
+              ],
+              "cancel": 0.7727,
+              "travel": {
+                "kind": "step",
+                "m": 0.3,
+                "wait": 0.1364
+              },
+              "damage": 1,
+              "stamina": 18,
+              "poise": 14
+            },
+            "cut-2": {
+              "clip": "mv_sword_cut-2",
+              "swing": "left",
+              "role": "filler",
+              "dur": 0.7667,
+              "contact": [
+                0.41,
+                0.5
+              ],
+              "cancel": 0.7826,
+              "travel": {
+                "kind": "step",
+                "m": 0.3,
+                "wait": 0.1304
+              },
+              "damage": 1.1,
+              "stamina": 18,
+              "poise": 14
+            },
+            "cut-3": {
+              "clip": "mv_sword_cut-3",
+              "swing": "right",
+              "role": "finisher",
+              "dur": 0.8667,
+              "contact": [
+                0.42,
+                0.5
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.4,
+                "wait": 0.1154
+              },
+              "damage": 1.3,
+              "impact": 2,
+              "stamina": 20,
+              "poise": 18
+            },
+            "overhead": {
+              "clip": "mv_sword_overhead",
+              "swing": "back",
+              "role": "opener",
+              "dur": 1.3,
+              "contact": [
+                0.4,
+                0.46
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.5,
+                "wait": 0.0769
+              },
+              "damage": 2.4,
+              "impact": 3.5,
+              "topple": true,
+              "cooldown": 0.3333,
+              "stamina": 32,
+              "poise": 32
+            },
+            "thrust": {
+              "clip": "mv_sword_thrust",
+              "swing": "forward",
+              "role": "opener",
+              "dur": 0.9333,
+              "contact": [
+                0.43,
+                0.5
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.6,
+                "wait": 0.1071
+              },
+              "damage": 1.6,
+              "impact": 1.5,
+              "cooldown": 0.5,
+              "stamina": 24,
+              "poise": 20
+            }
+          },
+          "tree": {
+            "L": {
+              "move": "cut-1",
+              "depth": 1,
+              "combos": [
+                "three-cuts"
+              ],
+              "next": {
+                "L": {
+                  "move": "cut-2",
+                  "depth": 2,
+                  "combos": [
+                    "three-cuts"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "cut-3",
+                      "depth": 3,
+                      "combos": [
+                        "three-cuts"
+                      ],
+                      "ends": [
+                        "three-cuts"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "H": {
+              "move": "overhead",
+              "depth": 1,
+              "combos": [
+                "overhead"
+              ],
+              "ends": [
+                "overhead"
+              ]
+            },
+            "bH": {
+              "move": "thrust",
+              "depth": 1,
+              "combos": [
+                "thrust"
+              ],
+              "ends": [
+                "thrust"
+              ]
+            }
+          },
+          "ready": "mv_sword_ready",
+          "buffer": 0.2667,
+          "late": 0.2,
+          "pause": [
+            0.3333,
+            1
+          ],
+          "blend": 0.1,
+          "rest": 0.6667,
+          "stamina": true,
+          "poise": true
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "hero",
+        "hittable": true,
+        "radius": 0.5,
+        "egg": {
+          "a": 0.35,
+          "c": 0.9,
+          "cz": 0.9
+        }
+      },
+      "transform": {
+        "pos": [
+          11.002,
+          4.25,
+          0
+        ],
+        "heading": 1.57
+      }
+    },
+    {
+      "id": "foe-orc-t1f1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "bold",
+          "rank": "minion",
+          "skill": "regular",
+          "perception": "sight"
+        },
+        "speed": 3.6,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": false,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.2,
+            "strikeDamage": 10,
+            "strikeDur": 0.9,
+            "strikeContact": [
+              0.5556,
+              0.6296
+            ],
+            "figure": "foe-orc"
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.597
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-orc",
+        "hittable": true,
+        "hp": 7,
+        "poise": 30,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.798,
+          "cz": 0.798
+        },
+        "hpBar": "target",
+        "targetRim": [
+          1,
+          0.86,
+          0.6
+        ],
+        "vanish": {
+          "is": "sink",
+          "linger": 1.4,
+          "die": "fall"
+        },
+        "poiseRegen": 13,
+        "poiseDelay": 2.31
+      },
+      "transform": {
+        "pos": [
+          11,
+          8.5,
+          0
+        ],
+        "heading": -1.571
+      },
+      "dormant": true
+    },
+    {
+      "id": "foe-orc-t2f1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "bold",
+          "rank": "minion",
+          "skill": "regular",
+          "perception": "sight"
+        },
+        "speed": 3.6,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": false,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.2,
+            "strikeDamage": 10,
+            "strikeDur": 0.9,
+            "strikeContact": [
+              0.5556,
+              0.6296
+            ],
+            "figure": "foe-orc"
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.597
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-orc",
+        "hittable": true,
+        "hp": 7,
+        "poise": 30,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.798,
+          "cz": 0.798
+        },
+        "hpBar": "target",
+        "targetRim": [
+          1,
+          0.86,
+          0.6
+        ],
+        "vanish": {
+          "is": "sink",
+          "linger": 1.4,
+          "die": "fall"
+        },
+        "poiseRegen": 13,
+        "poiseDelay": 2.31
+      },
+      "transform": {
+        "pos": [
+          15.714,
+          29.338,
+          0
+        ],
+        "heading": -2.403
+      },
+      "dormant": true
+    },
+    {
+      "id": "foe-orc-t2f2",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "bold",
+          "rank": "minion",
+          "skill": "regular",
+          "perception": "sight"
+        },
+        "speed": 3.6,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": false,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.2,
+            "strikeDamage": 10,
+            "strikeDur": 0.9,
+            "strikeContact": [
+              0.5556,
+              0.6296
+            ],
+            "figure": "foe-orc"
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.597
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-orc",
+        "hittable": true,
+        "hp": 7,
+        "poise": 30,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.798,
+          "cz": 0.798
+        },
+        "hpBar": "target",
+        "targetRim": [
+          1,
+          0.86,
+          0.6
+        ],
+        "vanish": {
+          "is": "sink",
+          "linger": 1.4,
+          "die": "fall"
+        },
+        "poiseRegen": 13,
+        "poiseDelay": 2.31
+      },
+      "transform": {
+        "pos": [
+          11.5,
+          31.2,
+          0
+        ],
+        "heading": -1.571
+      },
+      "dormant": true
+    },
+    {
+      "id": "foe-orc-t2f3",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "bold",
+          "rank": "minion",
+          "skill": "regular",
+          "perception": "sight"
+        },
+        "speed": 3.6,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": false,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.2,
+            "strikeDamage": 10,
+            "strikeDur": 0.9,
+            "strikeContact": [
+              0.5556,
+              0.6296
+            ],
+            "figure": "foe-orc"
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.597
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-orc",
+        "hittable": true,
+        "hp": 7,
+        "poise": 30,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.798,
+          "cz": 0.798
+        },
+        "hpBar": "target",
+        "targetRim": [
+          1,
+          0.86,
+          0.6
+        ],
+        "vanish": {
+          "is": "sink",
+          "linger": 1.4,
+          "die": "fall"
+        },
+        "poiseRegen": 13,
+        "poiseDelay": 2.31
+      },
+      "transform": {
+        "pos": [
+          15.714,
+          29.338,
+          0
+        ],
+        "heading": -2.403
+      },
+      "dormant": true
+    },
+    {
+      "id": "foe-wight-t2f1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "bold",
+          "rank": "elite",
+          "skill": "regular"
+        },
+        "speed": 2.4,
+        "meleeSeek": true,
+        "meleeCombo": false,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 2,
+            "strikeDamage": 30,
+            "strikeDur": 1.533,
+            "strikeContact": [
+              0.5217,
+              0.6087
+            ],
+            "figure": "foe-wight"
+          }
+        ],
+        "foe": {
+          "move": "chase",
+          "stomp": "bounce"
+        },
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.84,
+        "collideRadius": 0.345,
+        "collideHeight": 2.3
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-wight",
+        "hittable": true,
+        "hp": 24,
+        "poise": 60,
+        "radius": 0.345,
+        "egg": {
+          "a": 0.402,
+          "c": 1.15,
+          "cz": 1.15
+        },
+        "hpBar": "target",
+        "targetRim": [
+          1,
+          0.86,
+          0.6
+        ],
+        "scale": 1.15,
+        "vanish": {
+          "is": "sink",
+          "linger": 2.4,
+          "die": "destroy",
+          "by": {
+            "swing": {
+              "die": "cleave"
+            },
+            "round": {
+              "die": "dismantle",
+              "sever": "some"
+            },
+            "burst": {
+              "die": "dismantle",
+              "sever": "all",
+              "kick": 1.6
+            },
+            "crush": {
+              "die": "dismantle",
+              "sever": "all"
+            },
+            "else": {
+              "die": "dismantle",
+              "sever": "all"
+            }
+          },
+          "inside": "#8a5a40"
+        },
+        "poiseRegen": 13,
+        "poiseDelay": 4.62
+      },
+      "transform": {
+        "pos": [
+          11.5,
+          31.2,
+          0
+        ],
+        "heading": -1.571
+      },
+      "dormant": true
+    },
+    {
+      "id": "foe-orc-t3f1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "bold",
+          "rank": "minion",
+          "skill": "regular",
+          "perception": "sight"
+        },
+        "speed": 3.6,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": false,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.2,
+            "strikeDamage": 10,
+            "strikeDur": 0.9,
+            "strikeContact": [
+              0.5556,
+              0.6296
+            ],
+            "figure": "foe-orc"
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.597
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-orc",
+        "hittable": true,
+        "hp": 7,
+        "poise": 30,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.798,
+          "cz": 0.798
+        },
+        "hpBar": "target",
+        "targetRim": [
+          1,
+          0.86,
+          0.6
+        ],
+        "vanish": {
+          "is": "sink",
+          "linger": 1.4,
+          "die": "fall"
+        },
+        "poiseRegen": 13,
+        "poiseDelay": 2.31
+      },
+      "transform": {
+        "pos": [
+          12,
+          51,
+          0
+        ],
+        "heading": 1.571
+      },
+      "dormant": true
+    },
+    {
+      "id": "foe-orc-archer-t3f1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "bold",
+          "rank": "minion",
+          "skill": "regular",
+          "perception": "memory",
+          "pathing": "navmesh"
+        },
+        "speed": 3.6,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "cover": {
+          "radius": 7,
+          "hold": 2.5
+        },
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.699
+      },
+      "weapon": {
+        "fireClass": "sight",
+        "damage": 10
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-orc-archer",
+        "hittable": true,
+        "hp": 7,
+        "poise": 30,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.849,
+          "cz": 0.849
+        },
+        "hpBar": "target",
+        "targetRim": [
+          1,
+          0.86,
+          0.6
+        ],
+        "vanish": {
+          "is": "sink",
+          "linger": 1.4,
+          "die": "fall"
+        },
+        "poiseRegen": 13,
+        "poiseDelay": 2.31
+      },
+      "transform": {
+        "pos": [
+          17.5,
+          49.25,
+          2.4
+        ],
+        "heading": 2.325
+      },
+      "dormant": true
+    },
+    {
+      "id": "foe-orc-archer-t3f2",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "bold",
+          "rank": "minion",
+          "skill": "regular",
+          "perception": "memory",
+          "pathing": "navmesh"
+        },
+        "speed": 3.6,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "cover": {
+          "radius": 7,
+          "hold": 2.5
+        },
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.699
+      },
+      "weapon": {
+        "fireClass": "sight",
+        "damage": 10
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-orc-archer",
+        "hittable": true,
+        "hp": 7,
+        "poise": 30,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.849,
+          "cz": 0.849
+        },
+        "hpBar": "target",
+        "targetRim": [
+          1,
+          0.86,
+          0.6
+        ],
+        "vanish": {
+          "is": "sink",
+          "linger": 1.4,
+          "die": "fall"
+        },
+        "poiseRegen": 13,
+        "poiseDelay": 2.31
+      },
+      "transform": {
+        "pos": [
+          17.5,
+          49.25,
+          2.4
+        ],
+        "heading": 2.325
+      },
+      "dormant": true
+    },
+    {
+      "id": "foe-orc-archer-t3f3",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "bold",
+          "rank": "minion",
+          "skill": "regular",
+          "perception": "memory",
+          "pathing": "navmesh"
+        },
+        "speed": 3.6,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "cover": {
+          "radius": 7,
+          "hold": 2.5
+        },
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.699
+      },
+      "weapon": {
+        "fireClass": "sight",
+        "damage": 10
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-orc-archer",
+        "hittable": true,
+        "hp": 7,
+        "poise": 30,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.849,
+          "cz": 0.849
+        },
+        "hpBar": "target",
+        "targetRim": [
+          1,
+          0.86,
+          0.6
+        ],
+        "vanish": {
+          "is": "sink",
+          "linger": 1.4,
+          "die": "fall"
+        },
+        "poiseRegen": 13,
+        "poiseDelay": 2.31
+      },
+      "transform": {
+        "pos": [
+          6.5,
+          49.25,
+          2.4
+        ],
+        "heading": 0.816
+      },
+      "dormant": true
+    },
+    {
+      "id": "foe-volgoth-t5f1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "opportunist",
+          "rank": "boss",
+          "skill": "regular",
+          "perception": "memory",
+          "pathing": "navmesh",
+          "phases": [
+            {
+              "below": 0.5,
+              "shift": 1.2
+            }
+          ]
+        },
+        "speed": 5.1,
+        "meleeSeek": true,
+        "meleeCombo": false,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.4,
+            "strikeDamage": 20,
+            "strikeDur": 0.9,
+            "strikeContact": [
+              0.4444,
+              0.5556
+            ],
+            "figure": "foe-volgoth-t5f1"
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 2.88,
+        "collideRadius": 0.36,
+        "collideHeight": 2.16,
+        "boss": {
+          "kind": "human",
+          "name": "Volgoth",
+          "title": "the Second Praetor",
+          "look": {
+            "tell": "#c9a64a",
+            "hazard": "#5aa05a"
+          },
+          "seed": 1,
+          "first": 2,
+          "moves": {
+            "adder-thrust": {
+              "reach": 5,
+              "carries": true,
+              "tell": {
+                "for": 1,
+                "says": "draws the spear back along his forearm, coiled low behind the shield"
+              },
+              "hazards": [
+                {
+                  "shape": "line",
+                  "from": [
+                    0,
+                    0
+                  ],
+                  "to": [
+                    9,
+                    0
+                  ],
+                  "width": 1.6,
+                  "rise": 1.3,
+                  "at": 1,
+                  "for": 0.25,
+                  "harm": 0.2
+                }
+              ],
+              "open": {
+                "at": 1.6,
+                "for": 1.8
+              },
+              "reads": "a low spring down the lane: jump over it as it comes",
+              "id": "adder-thrust",
+              "says": "draws the spear back along his forearm, coiled low behind the shield",
+              "pattern": "lunge"
+            },
+            "hide-sweep": {
+              "reach": 6,
+              "tell": {
+                "for": 1,
+                "says": "swings the spear wide at chest height, the hide hood thrown back"
+              },
+              "hazards": [
+                {
+                  "shape": "sweep",
+                  "from": 1.2,
+                  "to": -1.2,
+                  "beam": 0.2,
+                  "reach": 9,
+                  "at": 1,
+                  "for": 0.9,
+                  "harm": 0.22,
+                  "low": true,
+                  "cover": true
+                }
+              ],
+              "open": {
+                "at": 2.1,
+                "for": 1.6
+              },
+              "reads": "a cut at chest height: down under it, behind cover, or out of its reach",
+              "id": "hide-sweep",
+              "says": "swings the spear wide at chest height, the hide hood thrown back",
+              "pattern": "scythe"
+            },
+            "shield-drive": {
+              "reach": 9,
+              "tell": {
+                "for": 1,
+                "says": "sets the shield and drives in behind it"
+              },
+              "hazards": [
+                {
+                  "shape": "line",
+                  "from": [
+                    0,
+                    0
+                  ],
+                  "to": [
+                    16,
+                    0
+                  ],
+                  "width": 2.4,
+                  "at": 1,
+                  "for": 0.7,
+                  "harm": 0.25,
+                  "says": "the boss along it"
+                }
+              ],
+              "open": {
+                "at": 1.9,
+                "for": 2.2
+              },
+              "reads": "a charge down a lane: out of its side; it overruns and stands winded",
+              "id": "shield-drive",
+              "says": "sets the shield and drives in behind it",
+              "pattern": "charge"
+            },
+            "serpent-spit": {
+              "reach": 6,
+              "tell": {
+                "for": 1.1,
+                "says": "the hide hood spreads like a cobra's; he spits, and where it lands is marked"
+              },
+              "hazards": [
+                {
+                  "shape": "disc",
+                  "origin": "target",
+                  "c": [
+                    0,
+                    0
+                  ],
+                  "r": 1.2,
+                  "at": 1.1,
+                  "for": 2.4,
+                  "harm": 0.12,
+                  "says": "a pool of venom"
+                }
+              ],
+              "open": {
+                "at": 3.5,
+                "for": 1.4
+              },
+              "reads": "venom spat where the body stood, burning there a while: out from under its mark, and off it while it burns",
+              "id": "serpent-spit",
+              "says": "the hide hood spreads like a cobra's; he spits, and where it lands is marked",
+              "pattern": "venom"
+            }
+          },
+          "phases": [
+            {
+              "moves": {
+                "adder-thrust": 3,
+                "hide-sweep": 2,
+                "shield-drive": 1
+              },
+              "tempo": 2.6
+            },
+            {
+              "moves": {
+                "adder-thrust": 3,
+                "hide-sweep": 2,
+                "shield-drive": 1,
+                "serpent-spit": 2
+              },
+              "tempo": 2
+            }
+          ],
+          "praetor": "volgoth",
+          "shield": true
+        },
+        "guard": {
+          "move": 0,
+          "push": 0.6,
+          "stun": 0.25,
+          "parry": -1,
+          "riposte": 0,
+          "stamina": {
+            "max": 100,
+            "cost": 34,
+            "regen": 20,
+            "break": 2.5
+          }
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-volgoth-t5f1",
+        "hittable": true,
+        "hp": 75,
+        "poise": 110,
+        "radius": 0.36,
+        "egg": {
+          "a": 0.504,
+          "c": 1.08,
+          "cz": 1.08
+        },
+        "hpBar": "none",
+        "targetRim": [
+          1,
+          0.86,
+          0.6
+        ],
+        "vanish": {
+          "is": "sink",
+          "linger": 2,
+          "die": "fall"
+        },
+        "scale": 1.2,
+        "poiseRegen": 13,
+        "poiseDelay": 8.46
+      },
+      "transform": {
+        "pos": [
+          39,
+          26,
+          0
+        ],
+        "heading": 1.571
+      },
+      "dormant": true
+    }
+  ],
+  "camera": {
+    "rule": "follow",
+    "target": "hero",
+    "dist": 8.45,
+    "height": 2.948,
+    "lookH": 1.1,
+    "lead": 1.5
+  },
+  "events": {
+    "hud": [
+      {
+        "text": "W / S  run · Z  walk · A / D  turn · Space  jump · click  strike · I status",
+        "slot": "bottom",
+        "ttl": 12
+      }
+    ],
+    "inputs": [
+      {
+        "on": "key",
+        "key": "i",
+        "emit": {
+          "type": "status"
+        }
+      }
+    ],
+    "look": {
+      "name": "Ebon",
+      "title": "rise",
+      "tokens": {
+        "ink": "#e4dac4",
+        "panel": "#0b0a08",
+        "line": "#6a5a3c",
+        "accent": "#c9a64a",
+        "accent2": "#7d6f55",
+        "mid": "#9a8f7a",
+        "harm": "#e0603a",
+        "hp": "#9c2418",
+        "stamina": "#5f7f3c",
+        "mp": "#3f5f8f",
+        "xp": "#c9a64a",
+        "shield": "#a89f8a",
+        "boss": "#8a1c12"
+      },
+      "frame": "hairline",
+      "corner": "square",
+      "plate": "gradient",
+      "focus": "glow",
+      "motion": "ease",
+      "fills": "solid",
+      "case": "upper",
+      "halo": "shadow",
+      "transition": "fade",
+      "backdrop": "dim",
+      "material": "none",
+      "overlay": "vignette",
+      "stage": "none",
+      "icons": "line",
+      "ornaments": [
+        "ticks"
+      ],
+      "hud": "bare",
+      "sounds": "crypt",
+      "from": "grim"
+    }
+  },
+  "figureGrade": "play",
+  "manaHud": {
+    "rows": "events",
+    "theme": {
+      "name": "Ebon Spirits's look",
+      "from": {
+        "name": "Ebon",
+        "title": "rise",
+        "tokens": {
+          "ink": "#e4dac4",
+          "panel": "#0b0a08",
+          "line": "#6a5a3c",
+          "accent": "#c9a64a",
+          "accent2": "#7d6f55",
+          "mid": "#9a8f7a",
+          "harm": "#e0603a",
+          "hp": "#9c2418",
+          "stamina": "#5f7f3c",
+          "mp": "#3f5f8f",
+          "xp": "#c9a64a",
+          "shield": "#a89f8a",
+          "boss": "#8a1c12"
+        },
+        "frame": "hairline",
+        "corner": "square",
+        "plate": "gradient",
+        "focus": "glow",
+        "motion": "ease",
+        "fills": "solid",
+        "case": "upper",
+        "halo": "shadow",
+        "transition": "fade",
+        "backdrop": "dim",
+        "material": "none",
+        "overlay": "vignette",
+        "stage": "none",
+        "icons": "line",
+        "ornaments": [
+          "ticks"
+        ],
+        "hud": "bare",
+        "sounds": "crypt",
+        "from": "grim"
+      }
+    },
+    "heroName": "Warrior"
+  }
+}
