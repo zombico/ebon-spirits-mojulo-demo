@@ -45,7 +45,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 1105419173
+      "seed": 767919274
     }
   },
   "program": {
@@ -347,6 +347,7 @@
             "arena": 3
           }
         ],
+        "skip": true,
         "flask": {
           "heal": 0.4,
           "charges": 3
@@ -467,7 +468,8 @@
     "color": {
       "boron": 1,
       "copper": 0.6
-    }
+    },
+    "steady": 0.8
   },
   "grade": {
     "saturation": 0.85,
@@ -1055,6 +1057,10 @@
         "buffer": 0.1,
         "airControl": 0.1,
         "noJump": true,
+        "dive": {
+          "jump": false,
+          "boost": true
+        },
         "jumpCut": 3.2139,
         "combo": 1,
         "hitstop": {
@@ -2410,7 +2416,7 @@
   "events": {
     "hud": [
       {
-        "text": "W / S  run · Z  walk · A / D  turn · Space  jump · click  strike · I status",
+        "text": "W / S  run · Z  walk · A / D  turn · Space  roll · click  strike · I status",
         "slot": "bottom",
         "ttl": 12
       }
