@@ -35,7 +35,7 @@ same game, byte-for-byte where it matters.
 
 ## Files
 
-- `game.html` — 434 KB
+- `game.html` — 435 KB
 - `recipe/` — 4 files, 164 KB
 - `assets/` — 18 files, 59 MB
 - `levels/` — 3 files, 22 MB

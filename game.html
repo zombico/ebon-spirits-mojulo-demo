@@ -737,6 +737,7 @@
 .mana-root[data-flash=reduced]{--mana-sheen:0!important;--mana-tx:none!important}
 .mana-root[data-flash=reduced] [data-ch]{animation:mana-pop calc(var(--mana-dur) * 1.5) var(--mana-ease)}
 @media (prefers-reduced-motion:reduce){.mana-root{--mana-travel:0px!important;--mana-pop:1!important;--mana-stagger:0ms!important;--mana-glide:0ms!important;--mana-loop:paused!important;--mana-sheen:0!important;--mana-tx:none!important;--mana-snap:0px!important;--mana-nudge:0px!important}}
+.mana-root [data-letters] .mana-word{display:inline-block;white-space:nowrap}
 .mana-root [data-letters] .mana-letter{display:inline-block;white-space:pre;animation-duration:calc(var(--mana-dur) * 3);animation-timing-function:var(--mana-ease);animation-fill-mode:both;animation-delay:calc(var(--n) * var(--mana-stagger))}
 .mana-root [data-letters=rise] .mana-letter{animation-name:mana-letter-rise}
 .mana-root [data-letters=slam] .mana-letter{animation-name:mana-letter-slam}
@@ -1474,9 +1475,16 @@ const __manaUi = (function buildManaUi() {
             // (a display entering letter by letter: each letter its own span, numbered for its delay, the whole read aloud
             // as one word; absent, the words as they were)
             if (p.letters !== 'none' && p.role !== 'numeral' && String(p.value).length) {
-              const chars = Array.from(String(p.value));
-              return ['span', { class: cls, 'data-role': p.role, 'data-tone': tone, 'data-echo': p.role === 'display' ? p.value : null, 'data-letters': p.letters, 'aria-label': String(p.value) },
-                ...chars.map((ch, i) => ['span', { class: 'mana-letter', 'aria-hidden': 'true', style: `--n:${i}` }, ch])];
+              // (each word's letters held together, so a line breaks between words and never inside one; the spaces
+              // between them letters of their own, numbered in turn)
+              const chars = Array.from(String(p.value)), letter = (ch, i) => ['span', { class: 'mana-letter', 'aria-hidden': 'true', style: `--n:${i}` }, ch], kids = [];
+              for (let i = 0; i < chars.length;) {
+                if (chars[i] === ' ') { kids.push(letter(' ', i)); i++; continue; }
+                const w = [];
+                while (i < chars.length && chars[i] !== ' ') { w.push(letter(chars[i], i)); i++; }
+                kids.push(['span', { class: 'mana-word' }, ...w]);
+              }
+              return ['span', { class: cls, 'data-role': p.role, 'data-tone': tone, 'data-echo': p.role === 'display' ? p.value : null, 'data-letters': p.letters, 'aria-label': String(p.value) }, ...kids];
             }
             if (p.role !== 'numeral') return ['span', { class: cls, 'data-role': p.role, 'data-tone': tone, 'data-echo': p.role === 'display' ? p.value : null }, p.value];
             const c = changeOf(key, p.value);
@@ -3520,6 +3528,8 @@ const __mojFlowK = (function buildFlowKernel() {
     for (const k of order) {
       if (!net[k]) continue;
       const [sl, item] = k.split('\u0001');
+      // (money read as money: dollars, '+$40,000')
+      if (item === 'usd') { out.push((net[k] > 0 ? '+' : '−') + '$' + Math.abs(net[k]).toLocaleString('en-US')); continue; }
       out.push((net[k] > 0 ? '+' : '−') + Math.abs(net[k]) + ' ' + item + (named ? ' · ' + sl : ''));
     }
     for (const ev of events) {
