@@ -23,7 +23,7 @@
       "lock": {
         "accent": "#a8401c"
       },
-      "seed": 1489109244
+      "seed": 730080181
     },
     "light": {
       "shade": 0.26
@@ -977,7 +977,7 @@
             }
           ]
         },
-        "speed": 0.777,
+        "speed": 0.732,
         "meleeSeek": true,
         "meleeCombo": false,
         "loadout": [
@@ -996,7 +996,7 @@
         ],
         "eye": 0,
         "step": 0.3,
-        "stride": 1.127,
+        "stride": 1.061,
         "collideRadius": 0.36,
         "collideHeight": 2.16,
         "boss": {
@@ -1161,6 +1161,9 @@
           "counts": true,
           "marks": "none",
           "recover": true,
+          "marked": [
+            "serpent-spit"
+          ],
           "field": [
             5.56,
             5.56,
@@ -1208,6 +1211,7 @@
         },
         "scale": 1.2,
         "hitTint": "#ff7a2a",
+        "blockTint": "#9cc4ff",
         "poiseRegen": 13,
         "poiseDelay": 8.46
       },
