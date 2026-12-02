@@ -45,7 +45,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 1341053869
+      "seed": 387833391
     }
   },
   "program": {
@@ -570,7 +570,7 @@
         "leap": "Jump_Loop",
         "boost": "Jump_Loop",
         "squat": "Jump_Start",
-        "sprint": "Sprint_Loop"
+        "sprint": "sprint"
       }
     },
     "foe-caillus-t1f1": {
@@ -614,6 +614,7 @@
         "jumpSpeed": 3.2139,
         "jumpWindup": 0.1417,
         "stride": 1.72,
+        "sprintStride": 2.93,
         "eye": 0,
         "collideRadius": 0.3,
         "collideHeight": 1.7,
@@ -633,6 +634,7 @@
         "faceRate": 12.5664,
         "stamina": true,
         "boostSpeed": 6.2,
+        "runSprint": true,
         "boostMax": 8,
         "boostRegen": 3.6364,
         "overheatRegen": 2.6667,
@@ -860,7 +862,8 @@
               "blend": 0.1,
               "rest": 0.6667,
               "stamina": true,
-              "poise": true
+              "poise": true,
+              "offhand": "still"
             }
           }
         ],
@@ -1028,7 +1031,8 @@
           "blend": 0.1,
           "rest": 0.6667,
           "stamina": true,
-          "poise": true
+          "poise": true,
+          "offhand": "still"
         }
       },
       "body": {

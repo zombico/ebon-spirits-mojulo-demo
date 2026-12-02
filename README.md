@@ -14,7 +14,7 @@ hold the land. Each level is one arena and one duel: step in and its Praetor com
 
 | Keyboard and mouse | |
 | --- | --- |
-| W / S | run forward and back |
+| W / S | run forward (the sprint, nothing held) and back |
 | A / D | turn |
 | Z (hold) | walk |
 | Left click | light attack (three cuts) |
