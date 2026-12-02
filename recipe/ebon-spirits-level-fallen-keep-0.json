@@ -38,7 +38,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 336490246
+      "seed": 1097637666
     }
   },
   "program": {
@@ -1099,7 +1099,7 @@
             }
           ]
         },
-        "speed": 3.6,
+        "speed": 0.623,
         "sightRange": 30,
         "sightCone": 1.1,
         "meleeSeek": true,
@@ -1120,7 +1120,7 @@
         ],
         "eye": 0,
         "step": 0.3,
-        "stride": 2.88,
+        "stride": 1.058,
         "collideRadius": 0.405,
         "collideHeight": 2.43,
         "boss": {
