@@ -38,7 +38,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 2134822908
+      "seed": 336490246
     }
   },
   "program": {
@@ -1275,7 +1275,13 @@
           ],
           "praetor": "svothrir",
           "closes": true,
-          "counts": true
+          "counts": true,
+          "field": [
+            0.705,
+            0.705,
+            23.295,
+            33.295
+          ]
         }
       },
       "body": {
