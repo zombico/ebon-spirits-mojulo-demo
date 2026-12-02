@@ -4,8 +4,7 @@
 
 A deliberate dark-fantasy action game in the God of War / Dark Souls vein, made with
 [mojulo](https://github.com/zombico/mojulo). You are the Warrior, a knight in a great helm. Three of the Ebon Praetors
-hold the land; each waits at the end of its level, past its rooms of orcs, archers and wights and a shrine to rest at.
-Walk the rooms in any order: a room passed by never keeps its Praetor away.
+hold the land. Each level is one arena and one duel: step in and its Praetor comes for you.
 
 1. **The Fallen Keep** — Svothrir, the First Praetor, in the treasury, his flail dragged sparking on the stone
 2. **The Barrow** — Caillus, under the oculus of the king's tomb, his greatsword's point raising grave dust
@@ -27,14 +26,14 @@ Walk the rooms in any order: a room passed by never keeps its Praetor away.
 | I | status |
 | Esc | pause |
 
-A gamepad works too. Every blow and every roll spends the one stamina pool, and the shield's guard draws on it too. A shrine refills
-your health and your flasks, and a death sends you back to the last one.
+A gamepad works too. Every blow and every roll spends the one stamina pool, and the shield's guard draws on it too. Three
+flasks heal you; a death sends you back to the arena's door with them refilled.
 
 ## Sound
 
 Steel and stone: every cut swings and lands by its weight, the shield blocks and parries, the foes shout, grunt and
 fall, and the halls are stone underfoot. An orchestral score: each level its own piece (the keep's tension, the barrow's
-sorrow, the deep hall's night), the battle when a room seals, and the Praetor's own when his arena does. The browser
+sorrow, the deep hall's night), and the Praetor's own when his arena seals. The browser
 starts the sound on your first click or key.
 
 ## Notes
