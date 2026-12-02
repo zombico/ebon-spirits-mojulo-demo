@@ -45,7 +45,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 1505725247
+      "seed": 1883691642
     }
   },
   "program": {
@@ -571,6 +571,11 @@
         "boost": "Jump_Loop",
         "squat": "Jump_Start",
         "sprint": "sprint"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
       }
     },
     "foe-caillus-t1f1": {
@@ -688,6 +693,9 @@
             "break": 0.8333
           }
         },
+        "flinch": 0.3333,
+        "flinchClip": "stagger",
+        "mercy": 1,
         "weapons": [
           {
             "id": "sword",
@@ -1301,6 +1309,8 @@
           "praetor": "caillus",
           "closes": true,
           "counts": true,
+          "marks": "none",
+          "recover": true,
           "field": [
             0.69,
             0.69,
@@ -1333,6 +1343,7 @@
           "die": "fall"
         },
         "scale": 1.3,
+        "hitTint": "#ff7a2a",
         "poiseRegen": 13,
         "poiseDelay": 8.46
       },

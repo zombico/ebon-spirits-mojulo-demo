@@ -38,7 +38,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 1097637666
+      "seed": 1791727320
     }
   },
   "program": {
@@ -593,6 +593,11 @@
         "boost": "Jump_Loop",
         "squat": "Jump_Start",
         "sprint": "sprint"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
       }
     },
     "foe-svothrir-t1f1": {
@@ -713,6 +718,9 @@
             "break": 0.8333
           }
         },
+        "flinch": 0.3333,
+        "flinchClip": "stagger",
+        "mercy": 1,
         "weapons": [
           {
             "id": "sword",
@@ -1276,6 +1284,8 @@
           "praetor": "svothrir",
           "closes": true,
           "counts": true,
+          "marks": "none",
+          "recover": true,
           "field": [
             0.705,
             0.705,
@@ -1309,6 +1319,7 @@
           "sever": "all"
         },
         "scale": 1.35,
+        "hitTint": "#ff7a2a",
         "poiseRegen": 13,
         "poiseDelay": 8.46
       },
