@@ -45,7 +45,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 897373972
+      "seed": 1896844147
     }
   },
   "program": {
@@ -1745,10 +1745,10 @@
     "height": 2.948,
     "lookH": 1.1,
     "lead": 1.5,
+    "shoulder": 0.55,
     "steer": "orbit",
     "mouseLook": true,
-    "lockTrack": true,
-    "tall": true
+    "lockTrack": true
   },
   "events": {
     "hud": [
