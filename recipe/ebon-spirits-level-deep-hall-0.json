@@ -23,7 +23,7 @@
       "lock": {
         "accent": "#a8401c"
       },
-      "seed": 730080181
+      "seed": 1624370587
     },
     "light": {
       "shade": 0.26
@@ -968,7 +968,6 @@
           "aggressiveness": "opportunist",
           "rank": "boss",
           "skill": "regular",
-          "perception": "memory",
           "pathing": "navmesh",
           "phases": [
             {
@@ -1002,7 +1001,7 @@
         "boss": {
           "kind": "human",
           "name": "Volgoth",
-          "title": "the Second Praetor",
+          "title": "",
           "look": {
             "tell": "#c9a64a",
             "hazard": "#5aa05a"
@@ -1161,6 +1160,7 @@
           "counts": true,
           "marks": "none",
           "recover": true,
+          "faces": 4,
           "marked": [
             "serpent-spit"
           ],
@@ -1184,7 +1184,8 @@
             "regen": 20,
             "break": 2.5
           }
-        }
+        },
+        "meleeGiveUp": 0
       },
       "body": {
         "type": "figure-rig",
@@ -1287,6 +1288,7 @@
         "ticks"
       ],
       "hud": "bare",
+      "progress": "bar",
       "sounds": "crypt",
       "from": "grim"
     }
@@ -1332,6 +1334,7 @@
           "ticks"
         ],
         "hud": "bare",
+        "progress": "bar",
         "sounds": "crypt",
         "from": "grim"
       }

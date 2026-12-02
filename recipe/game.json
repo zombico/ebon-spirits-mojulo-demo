@@ -72,9 +72,59 @@
     "credits": {
       "roll": [
         {
-          "role": "Made with",
+          "role": "Creative director",
           "names": [
-            "mojulo"
+            "Fulgren"
+          ]
+        },
+        {
+          "role": "World and level supervision",
+          "names": [
+            "Fulgren"
+          ]
+        },
+        {
+          "role": "Character art direction",
+          "names": [
+            "Fulgren"
+          ]
+        },
+        {
+          "role": "Gameplay supervision",
+          "names": [
+            "Fulgren"
+          ]
+        },
+        {
+          "role": "Foes and bosses supervision",
+          "names": [
+            "Fulgren"
+          ]
+        },
+        {
+          "role": "mojulo studio 3.2.0",
+          "names": [
+            "Worlds and levels",
+            "Characters, props and vehicles",
+            "Play modes, animation and sound",
+            "Foes and bosses",
+            "Game design and production",
+            "Interface and UX",
+            "Music"
+          ]
+        },
+        {
+          "role": "The Praetors",
+          "names": [
+            "Svothrir",
+            "Caillus",
+            "Volgoth"
+          ]
+        },
+        {
+          "role": "Starring",
+          "names": [
+            "Warrior"
           ]
         }
       ]
@@ -122,6 +172,7 @@
           "ticks"
         ],
         "hud": "bare",
+        "progress": "bar",
         "sounds": "crypt",
         "from": "grim"
       }

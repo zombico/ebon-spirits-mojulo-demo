@@ -38,7 +38,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 1192036857
+      "seed": 1694484251
     }
   },
   "program": {
@@ -1099,7 +1099,6 @@
           "aggressiveness": "bold",
           "rank": "boss",
           "skill": "regular",
-          "perception": "sight",
           "phases": [
             {
               "below": 0.5,
@@ -1134,7 +1133,7 @@
         "boss": {
           "kind": "human",
           "name": "Svothrir",
-          "title": "the First Praetor",
+          "title": "",
           "look": {
             "tell": "#d9b44a",
             "hazard": "#8a6ad0"
@@ -1286,13 +1285,15 @@
           "counts": true,
           "marks": "none",
           "recover": true,
+          "faces": 4,
           "field": [
             0.705,
             0.705,
             23.295,
             33.295
           ]
-        }
+        },
+        "meleeGiveUp": 0
       },
       "body": {
         "type": "figure-rig",
@@ -1395,6 +1396,7 @@
         "ticks"
       ],
       "hud": "bare",
+      "progress": "bar",
       "sounds": "crypt",
       "from": "grim"
     }
@@ -1440,6 +1442,7 @@
           "ticks"
         ],
         "hud": "bare",
+        "progress": "bar",
         "sounds": "crypt",
         "from": "grim"
       }

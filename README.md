@@ -36,6 +36,19 @@ fall, and the halls are stone underfoot. An orchestral score: each level its own
 sorrow, the deep hall's night), and the Praetor's own when his arena seals. The browser
 starts the sound on your first click or key.
 
+## Credits
+
+Derived from the game's recipe (mojulo's credits: who made the game, read from what was recorded):
+
+- **Creative director:** Fulgren
+- **World and level, character art, gameplay, foes and bosses supervision:** Fulgren
+- **mojulo studio 3.2.0:** worlds and levels; characters, props and vehicles; play modes, animation and sound; foes and
+  bosses; game design and production; interface and UX; music
+- **The Praetors:** Svothrir, Caillus, Volgoth
+- **Starring:** the Warrior
+
+The roll is in the game under Credits on the title menu.
+
 ## Notes
 
 - It needs a real GPU: it is a 3D game in the browser (three.js), loading about 30 MB per level.

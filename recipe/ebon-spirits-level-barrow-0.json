@@ -45,7 +45,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 1089898530
+      "seed": 1209569751
     }
   },
   "program": {
@@ -1115,7 +1115,7 @@
         "boss": {
           "kind": "human",
           "name": "Caillus",
-          "title": "the Third Praetor",
+          "title": "",
           "look": {
             "tell": "#e0d6c0",
             "hazard": "#b04a3a"
@@ -1311,13 +1311,15 @@
           "counts": true,
           "marks": "none",
           "recover": true,
+          "faces": 4,
           "field": [
             0.69,
             0.69,
             23.31,
             25.31
           ]
-        }
+        },
+        "meleeGiveUp": 0
       },
       "body": {
         "type": "figure-rig",
@@ -1419,6 +1421,7 @@
         "ticks"
       ],
       "hud": "bare",
+      "progress": "bar",
       "sounds": "crypt",
       "from": "grim"
     }
@@ -1464,6 +1467,7 @@
           "ticks"
         ],
         "hud": "bare",
+        "progress": "bar",
         "sounds": "crypt",
         "from": "grim"
       }
