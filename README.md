@@ -14,8 +14,8 @@ hold the land. Each level is one arena and one duel: step in and its Praetor com
 
 | Keyboard and mouse | |
 | --- | --- |
-| W / S | run forward (the sprint, nothing held) and back |
-| A / D | turn |
+| W A S D | run (the sprint, nothing held), relative to the camera |
+| Mouse | turn the camera |
 | Z (hold) | walk |
 | Left click | light attack (three cuts) |
 | Right click | heavy attack: an overhead; back + heavy, a lunging thrust |
@@ -26,7 +26,7 @@ hold the land. Each level is one arena and one duel: step in and its Praetor com
 | I | status |
 | Esc | pause |
 
-A gamepad works too. Every blow and every roll spends the one stamina pool, and the shield's guard draws on it too. Three
+A gamepad works too: the left stick moves, the right stick turns the camera. Every blow and every roll spends the one stamina pool, and the shield's guard draws on it too. Three
 flasks heal you; a death sends you back to the arena's door with them refilled.
 
 ## Sound

@@ -45,7 +45,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 1019857275
+      "seed": 897373972
     }
   },
   "program": {
@@ -573,12 +573,29 @@
         "leap": "Jump_Loop",
         "boost": "Jump_Loop",
         "squat": "Jump_Start",
-        "sprint": "sprint"
+        "sprint": "sprint",
+        "guard": "walk"
       },
       "moves": {
         "stagger": "stagger",
         "topple": "knockedOutDown",
         "getup": "knockedOutUp"
+      }
+    },
+    "hero-sheathed": {
+      "heroRef": "ebon-spirits-hero-sheathed",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "jog",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "jog",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "sprint",
+        "guard": "walk"
       }
     },
     "foe-caillus-t1f1": {
@@ -632,10 +649,21 @@
         "collideRadius": 0.3,
         "collideHeight": 1.7,
         "step": 0.3,
+        "move": "camera",
         "strikeContact": [
           0.4091,
           0.5
         ],
+        "combat": {
+          "near": 10,
+          "far": 15,
+          "linger": 3,
+          "speed": 2.4,
+          "stride": 1.6,
+          "run": true,
+          "drawn": "hero",
+          "sheathed": "hero-sheathed"
+        },
         "stomp": {
           "low": 0.6,
           "high": 1.806,
@@ -1053,7 +1081,337 @@
       },
       "body": {
         "type": "figure-rig",
-        "figure": "hero",
+        "figure": "hero-sheathed",
+        "layers": {
+          "combat": [
+            {
+              "pivot": "lumbar",
+              "chain": [
+                "torso",
+                "neck",
+                "head",
+                "jaw",
+                "clavicleR",
+                "upperArmR",
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR",
+                "shoulderFoldR",
+                "clavicleL",
+                "upperArmL",
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL",
+                "shoulderFoldL"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": -8
+            },
+            {
+              "pivot": "upperArmR",
+              "chain": [
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 40
+            },
+            {
+              "pivot": "foreArmR",
+              "chain": [
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 45
+            },
+            {
+              "pivot": "upperArmL",
+              "chain": [
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 25
+            },
+            {
+              "pivot": "foreArmL",
+              "chain": [
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 30
+            },
+            {
+              "pivot": "thighR",
+              "chain": [
+                "shankR",
+                "kneeFoldR",
+                "footR",
+                "toesR"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -9
+            },
+            {
+              "pivot": "thighL",
+              "chain": [
+                "shankL",
+                "kneeFoldL",
+                "footL",
+                "toesL"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 9
+            }
+          ],
+          "surrender": [
+            {
+              "pivot": "upperArmR",
+              "chain": [
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -80
+            },
+            {
+              "pivot": "foreArmR",
+              "chain": [
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -85
+            },
+            {
+              "pivot": "upperArmL",
+              "chain": [
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 80
+            },
+            {
+              "pivot": "foreArmL",
+              "chain": [
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 85
+            },
+            {
+              "pivot": "neck",
+              "chain": [
+                "head",
+                "jaw"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": -28
+            }
+          ]
+        },
         "hittable": true,
         "radius": 0.5,
         "egg": {
@@ -1386,12 +1744,16 @@
     "dist": 8.45,
     "height": 2.948,
     "lookH": 1.1,
-    "lead": 1.5
+    "lead": 1.5,
+    "steer": "orbit",
+    "mouseLook": true,
+    "lockTrack": true,
+    "tall": true
   },
   "events": {
     "hud": [
       {
-        "text": "W / S  run · Z  walk · A / D  turn · Space  roll · click  strike · I status",
+        "text": "W A S D  move · Z  walk · mouse / right stick  look · Space  roll · click  strike · I status",
         "slot": "bottom",
         "ttl": 12
       }
@@ -1446,6 +1808,7 @@
       "from": "grim"
     }
   },
+  "lock": true,
   "figureGrade": "play",
   "manaHud": {
     "rows": "events",
