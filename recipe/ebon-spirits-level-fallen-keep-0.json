@@ -38,7 +38,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 292165697
+      "seed": 1077189555
     }
   },
   "program": {
@@ -1129,7 +1129,7 @@
           {
             "name": "blow",
             "strike": "melee",
-            "strikeReach": 1.2,
+            "strikeReach": 2.55,
             "strikeDamage": 10,
             "strikeDur": 0.9,
             "strikeContact": [
@@ -1156,7 +1156,7 @@
           "first": 2,
           "moves": {
             "gravefall": {
-              "reach": 3,
+              "reach": 2.7,
               "tell": {
                 "for": 1.2,
                 "says": "hauls the chain up over his hood; the ball hangs a breath, then falls"
@@ -1188,7 +1188,7 @@
               "pattern": "cleave"
             },
             "iron-crescent": {
-              "reach": 6,
+              "reach": 2.7,
               "tell": {
                 "for": 1,
                 "says": "draws the flail back low across his hip; the crescent on his breast catches the light"
@@ -1217,7 +1217,7 @@
               "pattern": "scythe"
             },
             "chain-wheel": {
-              "reach": 5,
+              "reach": 2.7,
               "tell": {
                 "for": 1.1,
                 "says": "lets the chain run out and wheels it round his head"
@@ -1295,6 +1295,7 @@
             }
           ],
           "praetor": "svothrir",
+          "arm": 3,
           "closes": true,
           "counts": true,
           "marks": "none",

@@ -45,7 +45,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 759521209
+      "seed": 1019857275
     }
   },
   "program": {
@@ -1107,7 +1107,7 @@
           {
             "name": "blow",
             "strike": "melee",
-            "strikeReach": 2,
+            "strikeReach": 2.21,
             "strikeDamage": 30,
             "strikeDur": 1.533,
             "strikeContact": [
@@ -1138,7 +1138,7 @@
           "first": 2,
           "moves": {
             "hew": {
-              "reach": 3.2,
+              "reach": 2.34,
               "tell": {
                 "for": 1.2,
                 "says": "lifts the greatsword over his helm in both hands"
@@ -1170,7 +1170,7 @@
               "pattern": "cleave"
             },
             "held-hew": {
-              "reach": 3.2,
+              "reach": 2.34,
               "tell": {
                 "for": 1.2,
                 "says": "lifts the greatsword over his helm, and holds it there"
@@ -1202,7 +1202,7 @@
               "pattern": "cleave"
             },
             "reaping-arc": {
-              "reach": 6,
+              "reach": 2.34,
               "tell": {
                 "for": 1.1,
                 "says": "draws the blade back low behind his hip; the arc it will reap is marked"
@@ -1264,7 +1264,7 @@
               "pattern": "lunge"
             },
             "ground-splitter": {
-              "reach": 5,
+              "reach": 2.34,
               "tell": {
                 "for": 1.1,
                 "says": "reverses the greatsword and raises it point down over the floor"
@@ -1321,6 +1321,7 @@
             }
           ],
           "praetor": "caillus",
+          "arm": 2.6,
           "closes": true,
           "counts": true,
           "marks": "none",
