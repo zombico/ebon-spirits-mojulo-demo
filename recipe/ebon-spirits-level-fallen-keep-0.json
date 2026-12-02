@@ -38,7 +38,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 1694484251
+      "seed": 292165697
     }
   },
   "program": {
@@ -122,6 +122,9 @@
         "flask": {
           "heal": 0.4,
           "charges": 3
+        },
+        "struck": {
+          "shake": 0.45
         },
         "audit": {
           "kind": "walkto",
@@ -619,7 +622,12 @@
         "walk": "walk",
         "forward": "walk",
         "strafe": "walk",
-        "turn": "walk"
+        "turn": "walk",
+        "swing_neutral": "blow",
+        "swing_forward": "blow",
+        "swing_back": "blow",
+        "swing_left": "blow",
+        "swing_right": "blow"
       },
       "drag": {
         "hand": "L",
@@ -1077,7 +1085,13 @@
           "a": 0.35,
           "c": 0.9,
           "cz": 0.9
-        }
+        },
+        "collide": {
+          "a": 0.35,
+          "c": 0.9,
+          "cz": 0.9
+        },
+        "hitTint": "#ff3a24"
       },
       "transform": {
         "pos": [
@@ -1321,6 +1335,11 @@
         },
         "scale": 1.35,
         "hitTint": "#ff7a2a",
+        "collide": {
+          "a": 0.567,
+          "c": 1.215,
+          "cz": 1.215
+        },
         "poiseRegen": 13,
         "poiseDelay": 8.46
       },
