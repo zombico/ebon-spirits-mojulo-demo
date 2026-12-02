@@ -23,7 +23,7 @@
       "lock": {
         "accent": "#a8401c"
       },
-      "seed": 402773355
+      "seed": 1642920122
     },
     "light": {
       "shade": 0.26
@@ -74,7 +74,7 @@
             "seals": [],
             "start": [
               16,
-              2.4,
+              8.5,
               0
             ],
             "gate": {
@@ -942,8 +942,8 @@
       },
       "transform": {
         "pos": [
-          16.002,
-          4.25,
+          16,
+          8.5,
           0
         ],
         "heading": 1.57
@@ -1149,6 +1149,8 @@
             }
           ],
           "praetor": "volgoth",
+          "closes": true,
+          "counts": true,
           "shield": true
         },
         "guard": {

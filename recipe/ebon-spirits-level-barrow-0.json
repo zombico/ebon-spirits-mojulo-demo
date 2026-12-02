@@ -45,7 +45,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 387833391
+      "seed": 1678755482
     }
   },
   "program": {
@@ -1273,7 +1273,8 @@
               "moves": {
                 "hew": 3,
                 "held-hew": 1,
-                "reaping-arc": 2
+                "reaping-arc": 2,
+                "run-through": 1
               },
               "tempo": 2.4
             },
@@ -1297,7 +1298,9 @@
               "tempo": 1.7
             }
           ],
-          "praetor": "caillus"
+          "praetor": "caillus",
+          "closes": true,
+          "counts": true
         }
       },
       "body": {
