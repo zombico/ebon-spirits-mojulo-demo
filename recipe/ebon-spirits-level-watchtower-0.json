@@ -1,0 +1,1948 @@
+{
+  "kind": "stage",
+  "geocube": {
+    "from": "gothic-night",
+    "era": "gen-7",
+    "inside": {
+      "bones": "gothic-stone"
+    },
+    "surfaces": {
+      "wall": {
+        "bond": "ashlar",
+        "stone": [
+          126,
+          118,
+          106
+        ],
+        "mortar": [
+          98,
+          92,
+          84
+        ],
+        "rows": 6,
+        "cols": 3,
+        "radius": 0.12,
+        "shadow": 0.2,
+        "mortarThick": 0.05,
+        "bevel": 0.12,
+        "vary": 30,
+        "grain": 14
+      }
+    },
+    "light": {
+      "shade": 0.42
+    },
+    "palette": {
+      "intent": "a cold stone night lit by fire",
+      "key": "low",
+      "heat": -0.7,
+      "weight": 0.6,
+      "activity": -0.4,
+      "scheme": "mono-accent",
+      "hues": {
+        "rock": 255
+      },
+      "lock": {
+        "accent": "#8a1c1c"
+      },
+      "seed": 605494840
+    }
+  },
+  "program": {
+    "use": "tower",
+    "seed": 556,
+    "rooms": {
+      "base": {
+        "w": 30,
+        "d": 30,
+        "h": 9
+      },
+      "stair": {
+        "w": 8,
+        "d": 16
+      },
+      "guard": {
+        "h": 7
+      },
+      "lookout": {
+        "h": 13,
+        "only": true
+      }
+    },
+    "civilization": "timber-hall"
+  },
+  "level": {
+    "mechanics": [
+      {
+        "kind": "wave-gauntlet",
+        "id": "tasks",
+        "arenas": [
+          {
+            "waves": [
+              {
+                "foes": [
+                  {
+                    "id": "foe-horthval-t1f1",
+                    "at": [
+                      15,
+                      23,
+                      0.3
+                    ]
+                  }
+                ]
+              }
+            ],
+            "enter": {
+              "at": [
+                15,
+                14,
+                0
+              ],
+              "radius": 6.4
+            },
+            "seals": [],
+            "start": [
+              15,
+              2.4,
+              0
+            ],
+            "gate": {
+              "color": "#7c6f96"
+            }
+          }
+        ],
+        "hits": 10,
+        "checkpoint": 1,
+        "flask": {
+          "heal": 0.4,
+          "charges": 3
+        },
+        "struck": {
+          "shake": 0.45
+        },
+        "audit": {
+          "kind": "walkto",
+          "via": [
+            [
+              15,
+              2.4,
+              0
+            ]
+          ],
+          "target": [
+            15,
+            14,
+            0
+          ]
+        }
+      }
+    ],
+    "exit": false
+  },
+  "plot": {
+    "lookout": {
+      "torches": 2,
+      "key": 3,
+      "fill": 0.7,
+      "vary": 0.4,
+      "window": {
+        "w": 7.5,
+        "h": 7,
+        "strength": 1.6,
+        "color": "#ffa860",
+        "breach": true,
+        "cast": true
+      },
+      "floor": {
+        "border": 1.6,
+        "walk": 4,
+        "medallion": {
+          "r": 6.5,
+          "rose": true
+        },
+        "ledgers": 0,
+        "lift": 3
+      },
+      "walls": {
+        "banners": {
+          "cloth": "#b8862e",
+          "trim": "none",
+          "device": "none"
+        },
+        "piers": {
+          "gold": "#2a2a2e",
+          "out": 0.45
+        }
+      },
+      "focus": "bell"
+    }
+  },
+  "atmosphere": {
+    "fog": 0.8,
+    "dust": 0.3
+  },
+  "fire": {
+    "embers": true,
+    "smoke": true,
+    "steady": 0.8
+  },
+  "grade": {
+    "contrast": 1.08,
+    "saturation": 0.94,
+    "warmth": 0.06,
+    "vignette": 0.35,
+    "grain": 0.12
+  },
+  "title": "Ebon Spirits · watchtower",
+  "play": {
+    "stats": {
+      "holders": [
+        "hero"
+      ],
+      "stats": [
+        {
+          "id": "hp",
+          "base": 100,
+          "min": 1
+        },
+        {
+          "id": "power",
+          "base": 10,
+          "min": 0
+        },
+        {
+          "id": "guard",
+          "base": 5,
+          "min": 0
+        }
+      ],
+      "resources": [
+        {
+          "id": "points",
+          "start": 0
+        }
+      ],
+      "level": {
+        "start": 1,
+        "max": 2,
+        "xp": {
+          "base": 100,
+          "growth": 1.5
+        },
+        "each": {
+          "raise": {
+            "hp": 10,
+            "power": 1
+          },
+          "grant": {
+            "points": 1
+          }
+        }
+      },
+      "bodies": {
+        "hpMax": "hp",
+        "power": "power"
+      }
+    },
+    "ui": {
+      "ask": {},
+      "seed": 1790871462,
+      "guide": {
+        "register": 0,
+        "stop": "modern",
+        "dials": {
+          "type": "system",
+          "frame": "none",
+          "plate": "clear",
+          "surface": "overlay",
+          "layout": "fluid",
+          "motion": "ease",
+          "sound": "silent",
+          "cursor": "system",
+          "light": "unlit"
+        },
+        "font": "system",
+        "tokens": {
+          "accent": "#5fb0ff",
+          "accent2": "#e8b96a",
+          "ink": "#ffffff",
+          "bg": "#0b1220",
+          "panel": "#0c101a",
+          "line": "#2a3b58"
+        },
+        "border": null,
+        "pixel": 0,
+        "pace": "scan",
+        "sources": {
+          "register": "default",
+          "tokens": "default",
+          "dials": {
+            "type": "register",
+            "frame": "register",
+            "plate": "register",
+            "surface": "register",
+            "layout": "register",
+            "motion": "register",
+            "sound": "register",
+            "cursor": "register",
+            "light": "register"
+          },
+          "font": "register",
+          "border": "default",
+          "pixel": "default",
+          "pace": "default"
+        }
+      },
+      "motion": {
+        "snap": 2,
+        "punch": 7,
+        "roll": 28,
+        "shake": 14,
+        "pulse": 40,
+        "hold-fade": 68,
+        "slide": 13,
+        "sway": 81
+      },
+      "status": {
+        "guide": "proposed",
+        "motion": "proposed",
+        "parts": "proposed",
+        "layout": "proposed",
+        "wireframes": "proposed"
+      }
+    },
+    "parts": [
+      {
+        "part": "readout",
+        "id": "hp",
+        "variant": "bar",
+        "bind": {
+          "from": "body",
+          "field": "hp"
+        },
+        "at": "bottom-left",
+        "label": "HP",
+        "max": "hero.hp",
+        "color": "harm"
+      }
+    ],
+    "cues": [
+      {
+        "id": "level-up",
+        "when": {
+          "levelled": "hero"
+        },
+        "then": {
+          "say": "Level up",
+          "as": "banner"
+        }
+      },
+      {
+        "id": "open-status",
+        "when": {
+          "on": "status"
+        },
+        "then": {
+          "open": "status"
+        }
+      }
+    ],
+    "menus": [
+      {
+        "id": "status",
+        "kind": "list",
+        "title": "Status",
+        "rows": [
+          {
+            "label": "hp",
+            "var": "hero.hp"
+          },
+          {
+            "label": "power",
+            "var": "hero.power"
+          },
+          {
+            "label": "guard",
+            "var": "hero.guard"
+          },
+          {
+            "label": "points",
+            "var": "hero.points"
+          },
+          {
+            "label": "level",
+            "var": "hero.level"
+          }
+        ]
+      }
+    ]
+  },
+  "audio": {
+    "sfx": {
+      "sheet": {
+        "style": "realistic",
+        "slots": {
+          "step": "step-concrete",
+          "jump": "jump",
+          "land": "land",
+          "dodge": "dodge",
+          "swing": "blade-swing",
+          "strike": "blade-hit"
+        },
+        "on": {
+          "door": "latch"
+        },
+        "steps": {
+          "gain": 0.15
+        },
+        "mix": {
+          "space": "open"
+        },
+        "moves": {
+          "swing": {
+            "sword": {
+              "light": "blade-swing",
+              "heavy": "blunt-swing",
+              "finisher": "blunt-swing"
+            }
+          },
+          "hit": {
+            "sword": {
+              "light": "blade-hit",
+              "heavy": "blade-hit",
+              "finisher": "knockout-blow"
+            }
+          },
+          "block": "block",
+          "parry": "blade-clash",
+          "break": "wood-break",
+          "draw": "bow-draw",
+          "loose": "bow-shot",
+          "arrow": "arrow-target",
+          "felled": "down",
+          "cycle": "weapon-switch",
+          "foeSwing": "blade-swing",
+          "hurt": "flesh-impact"
+        },
+        "foes": {
+          "orc": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "orc-archer": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "wight": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "dark-knight": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "svothrir": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "volgoth": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "caillus": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "horthval": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "hokkori": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "nekros": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "steelhead": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "morguis": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          }
+        }
+      }
+    },
+    "soundtrack": {
+      "score": {
+        "mood": "night",
+        "game": 1134348833
+      }
+    },
+    "combat": {
+      "score": {
+        "mood": "battle",
+        "game": 1134348833
+      }
+    },
+    "boss": {
+      "score": {
+        "mood": "boss",
+        "game": 1134348833
+      }
+    },
+    "bossVar": "__wg_tasks_s0"
+  },
+  "props": [
+    {
+      "id": "lookout/fight/dais",
+      "kind": "dais",
+      "room": "lookout",
+      "at": [
+        15,
+        23
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "lookout/fight/pillar-1a",
+      "kind": "pillar",
+      "room": "lookout",
+      "at": [
+        22.7,
+        10.8
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "lookout/fight/pillar-1b",
+      "kind": "pillar",
+      "room": "lookout",
+      "at": [
+        7.3,
+        10.8
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "lookout/fight/pillar-2a",
+      "kind": "pillar",
+      "room": "lookout",
+      "at": [
+        22.7,
+        17.2
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "lookout/fight/pillar-2b",
+      "kind": "pillar",
+      "room": "lookout",
+      "at": [
+        7.3,
+        17.2
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "lookout/fight/urn-1a",
+      "kind": "urn",
+      "room": "lookout",
+      "at": [
+        28,
+        19.833
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "lookout/fight/urn-1b",
+      "kind": "urn",
+      "room": "lookout",
+      "at": [
+        2,
+        19.833
+      ],
+      "facing": "+y"
+    },
+    {
+      "id": "lookout/fight/font",
+      "kind": "font",
+      "room": "lookout",
+      "at": [
+        2.9,
+        3.1
+      ],
+      "facing": "+y"
+    }
+  ],
+  "figures": {
+    "hero": {
+      "heroRef": "ebon-spirits-hero-equipped",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "jog",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "jog",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "sprint",
+        "guard": "walk"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero-sheathed": {
+      "heroRef": "ebon-spirits-hero-sheathed",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "jog",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "jog",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "sprint",
+        "guard": "walk"
+      }
+    },
+    "foe-horthval-t1f1": {
+      "heroRef": "ebon-spirits-foes-horthval",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Walk_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "idle": "stance",
+        "walk": "walk",
+        "forward": "walk",
+        "strafe": "walk",
+        "turn": "walk",
+        "swing_neutral": "blow",
+        "swing_forward": "blow",
+        "swing_back": "blow",
+        "swing_left": "blow",
+        "swing_right": "blow"
+      },
+      "drag": {
+        "hand": "R",
+        "tip": true,
+        "dust": "#8a8070",
+        "spark": "#ffb050"
+      }
+    }
+  },
+  "entities": [
+    {
+      "id": "hero",
+      "pilotable": true,
+      "rule": {
+        "type": "platform",
+        "speed": 4.2,
+        "walkSpeed": 1.6,
+        "walkStride": 2,
+        "turn": 2.6,
+        "jumpSpeed": 3.2139,
+        "jumpWindup": 0.1417,
+        "stride": 1.72,
+        "sprintStride": 2.93,
+        "eye": 0,
+        "collideRadius": 0.3,
+        "collideHeight": 1.7,
+        "step": 0.3,
+        "move": "camera",
+        "strikeContact": [
+          0.4091,
+          0.5
+        ],
+        "combat": {
+          "near": 10,
+          "far": 15,
+          "linger": 3,
+          "speed": 3,
+          "stride": 2,
+          "always": true,
+          "drawn": "hero",
+          "sheathed": "hero-sheathed"
+        },
+        "stomp": {
+          "low": 0.6,
+          "high": 1.806,
+          "blow": 20,
+          "mercy": 1
+        },
+        "accel": 9,
+        "decel": 13,
+        "faceRate": 12.5664,
+        "stamina": true,
+        "boostSpeed": 6.2,
+        "runSprint": true,
+        "boostMax": 8,
+        "boostRegen": 3.6364,
+        "overheatRegen": 2.6667,
+        "boostUnlockFrac": 0.3,
+        "boostDelay": 0.5,
+        "boostGuardRegen": 0.2,
+        "dodge": true,
+        "dodgeDur": 0.6667,
+        "dodgeSpeed": 4.8,
+        "dodgeBoostCost": 1.6,
+        "dodgeOverheat": false,
+        "dodgeCooldown": 0.2,
+        "dodgeIframes": [
+          0.05,
+          0.65
+        ],
+        "gravity": 9.81,
+        "fallGravity": 9.81,
+        "maxFall": 30,
+        "coyote": 0.05,
+        "buffer": 0.1,
+        "airControl": 0.1,
+        "noJump": true,
+        "dive": {
+          "jump": false,
+          "boost": true
+        },
+        "jumpCut": 3.2139,
+        "combo": 1,
+        "hitstop": {
+          "base": 3,
+          "perMs": 1.5,
+          "max": 9
+        },
+        "flask": {
+          "charges": 3,
+          "heal": 0.4,
+          "drink": 1.1,
+          "at": 0.6667,
+          "walk": 0.3
+        },
+        "guard": {
+          "move": 0.35,
+          "push": 1.4,
+          "stun": 0.2667,
+          "parry": 0.2,
+          "riposte": 1,
+          "stamina": {
+            "shared": true,
+            "cost": 2,
+            "break": 0.8333
+          }
+        },
+        "flinch": 0.3333,
+        "flinchClip": "stagger",
+        "mercy": 1,
+        "weapons": [
+          {
+            "id": "sword",
+            "name": "Sword and shield",
+            "figure": "drawn",
+            "guard": {
+              "clip": "mv_guard_sword",
+              "pose": "shield",
+              "prop": "shield"
+            },
+            "moveset": {
+              "moves": {
+                "cut-1": {
+                  "clip": "mv_sword_cut-1",
+                  "swing": "neutral",
+                  "role": "opener",
+                  "dur": 0.7333,
+                  "contact": [
+                    0.41,
+                    0.5
+                  ],
+                  "cancel": 0.7727,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.4,
+                    "wait": 0.1364
+                  },
+                  "damage": 1,
+                  "arc": 160,
+                  "stamina": 18,
+                  "poise": 14
+                },
+                "cut-2": {
+                  "clip": "mv_sword_cut-2",
+                  "swing": "left",
+                  "role": "filler",
+                  "dur": 0.7667,
+                  "contact": [
+                    0.41,
+                    0.5
+                  ],
+                  "cancel": 0.7826,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.4,
+                    "wait": 0.1304
+                  },
+                  "damage": 1.1,
+                  "arc": 200,
+                  "stamina": 18,
+                  "poise": 14
+                },
+                "cut-3": {
+                  "clip": "mv_sword_cut-3",
+                  "swing": "right",
+                  "role": "finisher",
+                  "dur": 0.8667,
+                  "contact": [
+                    0.42,
+                    0.5
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.7,
+                    "wait": 0.1154
+                  },
+                  "damage": 1.3,
+                  "impact": 2,
+                  "arc": 200,
+                  "stamina": 20,
+                  "poise": 18
+                },
+                "overhead": {
+                  "clip": "mv_sword_overhead",
+                  "swing": "back",
+                  "role": "opener",
+                  "dur": 1.3,
+                  "contact": [
+                    0.4,
+                    0.46
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.7,
+                    "wait": 0.0769
+                  },
+                  "damage": 2.4,
+                  "impact": 3.5,
+                  "topple": true,
+                  "cooldown": 0.3333,
+                  "arc": 110,
+                  "stamina": 32,
+                  "poise": 32
+                },
+                "thrust": {
+                  "clip": "mv_sword_thrust",
+                  "swing": "forward",
+                  "role": "opener",
+                  "dur": 0.9333,
+                  "contact": [
+                    0.43,
+                    0.5
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.7,
+                    "wait": 0.1071
+                  },
+                  "damage": 1.6,
+                  "impact": 1.5,
+                  "cooldown": 0.5,
+                  "arc": 60,
+                  "stamina": 24,
+                  "poise": 20
+                }
+              },
+              "tree": {
+                "L": {
+                  "move": "cut-1",
+                  "depth": 1,
+                  "combos": [
+                    "three-cuts"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "cut-2",
+                      "depth": 2,
+                      "combos": [
+                        "three-cuts"
+                      ],
+                      "next": {
+                        "L": {
+                          "move": "cut-3",
+                          "depth": 3,
+                          "combos": [
+                            "three-cuts"
+                          ],
+                          "ends": [
+                            "three-cuts"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                },
+                "H": {
+                  "move": "overhead",
+                  "depth": 1,
+                  "combos": [
+                    "overhead"
+                  ],
+                  "ends": [
+                    "overhead"
+                  ]
+                },
+                "bH": {
+                  "move": "thrust",
+                  "depth": 1,
+                  "combos": [
+                    "thrust"
+                  ],
+                  "ends": [
+                    "thrust"
+                  ]
+                }
+              },
+              "ready": "mv_sword_ready",
+              "buffer": 0.2667,
+              "late": 0.2,
+              "pause": [
+                0.3333,
+                1
+              ],
+              "blend": 0.1,
+              "rest": 0.6667,
+              "art": "inspired",
+              "stamina": true,
+              "poise": true,
+              "offhand": "still"
+            }
+          }
+        ],
+        "moveset": {
+          "moves": {
+            "cut-1": {
+              "clip": "mv_sword_cut-1",
+              "swing": "neutral",
+              "role": "opener",
+              "dur": 0.7333,
+              "contact": [
+                0.41,
+                0.5
+              ],
+              "cancel": 0.7727,
+              "travel": {
+                "kind": "step",
+                "m": 0.4,
+                "wait": 0.1364
+              },
+              "damage": 1,
+              "arc": 160,
+              "stamina": 18,
+              "poise": 14
+            },
+            "cut-2": {
+              "clip": "mv_sword_cut-2",
+              "swing": "left",
+              "role": "filler",
+              "dur": 0.7667,
+              "contact": [
+                0.41,
+                0.5
+              ],
+              "cancel": 0.7826,
+              "travel": {
+                "kind": "step",
+                "m": 0.4,
+                "wait": 0.1304
+              },
+              "damage": 1.1,
+              "arc": 200,
+              "stamina": 18,
+              "poise": 14
+            },
+            "cut-3": {
+              "clip": "mv_sword_cut-3",
+              "swing": "right",
+              "role": "finisher",
+              "dur": 0.8667,
+              "contact": [
+                0.42,
+                0.5
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.7,
+                "wait": 0.1154
+              },
+              "damage": 1.3,
+              "impact": 2,
+              "arc": 200,
+              "stamina": 20,
+              "poise": 18
+            },
+            "overhead": {
+              "clip": "mv_sword_overhead",
+              "swing": "back",
+              "role": "opener",
+              "dur": 1.3,
+              "contact": [
+                0.4,
+                0.46
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.7,
+                "wait": 0.0769
+              },
+              "damage": 2.4,
+              "impact": 3.5,
+              "topple": true,
+              "cooldown": 0.3333,
+              "arc": 110,
+              "stamina": 32,
+              "poise": 32
+            },
+            "thrust": {
+              "clip": "mv_sword_thrust",
+              "swing": "forward",
+              "role": "opener",
+              "dur": 0.9333,
+              "contact": [
+                0.43,
+                0.5
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.7,
+                "wait": 0.1071
+              },
+              "damage": 1.6,
+              "impact": 1.5,
+              "cooldown": 0.5,
+              "arc": 60,
+              "stamina": 24,
+              "poise": 20
+            }
+          },
+          "tree": {
+            "L": {
+              "move": "cut-1",
+              "depth": 1,
+              "combos": [
+                "three-cuts"
+              ],
+              "next": {
+                "L": {
+                  "move": "cut-2",
+                  "depth": 2,
+                  "combos": [
+                    "three-cuts"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "cut-3",
+                      "depth": 3,
+                      "combos": [
+                        "three-cuts"
+                      ],
+                      "ends": [
+                        "three-cuts"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "H": {
+              "move": "overhead",
+              "depth": 1,
+              "combos": [
+                "overhead"
+              ],
+              "ends": [
+                "overhead"
+              ]
+            },
+            "bH": {
+              "move": "thrust",
+              "depth": 1,
+              "combos": [
+                "thrust"
+              ],
+              "ends": [
+                "thrust"
+              ]
+            }
+          },
+          "ready": "mv_sword_ready",
+          "buffer": 0.2667,
+          "late": 0.2,
+          "pause": [
+            0.3333,
+            1
+          ],
+          "blend": 0.1,
+          "rest": 0.6667,
+          "art": "inspired",
+          "stamina": true,
+          "poise": true,
+          "offhand": "still"
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "hero-sheathed",
+        "layers": {
+          "combat": [
+            {
+              "pivot": "lumbar",
+              "chain": [
+                "torso",
+                "neck",
+                "head",
+                "jaw",
+                "clavicleR",
+                "upperArmR",
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR",
+                "shoulderFoldR",
+                "clavicleL",
+                "upperArmL",
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL",
+                "shoulderFoldL"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": -8
+            },
+            {
+              "pivot": "upperArmR",
+              "chain": [
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 40
+            },
+            {
+              "pivot": "foreArmR",
+              "chain": [
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 45
+            },
+            {
+              "pivot": "upperArmL",
+              "chain": [
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 25
+            },
+            {
+              "pivot": "foreArmL",
+              "chain": [
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 30
+            },
+            {
+              "pivot": "thighR",
+              "chain": [
+                "shankR",
+                "kneeFoldR",
+                "footR",
+                "toesR"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -9
+            },
+            {
+              "pivot": "thighL",
+              "chain": [
+                "shankL",
+                "kneeFoldL",
+                "footL",
+                "toesL"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 9
+            }
+          ],
+          "surrender": [
+            {
+              "pivot": "upperArmR",
+              "chain": [
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -80
+            },
+            {
+              "pivot": "foreArmR",
+              "chain": [
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -85
+            },
+            {
+              "pivot": "upperArmL",
+              "chain": [
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 80
+            },
+            {
+              "pivot": "foreArmL",
+              "chain": [
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 85
+            },
+            {
+              "pivot": "neck",
+              "chain": [
+                "head",
+                "jaw"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": -28
+            }
+          ]
+        },
+        "hittable": true,
+        "radius": 0.5,
+        "egg": {
+          "a": 0.35,
+          "c": 0.9,
+          "cz": 0.9
+        },
+        "collide": {
+          "a": 0.35,
+          "c": 0.9,
+          "cz": 0.9
+        },
+        "hitTint": "#ff3a24"
+      },
+      "transform": {
+        "pos": [
+          15.002,
+          4.25,
+          0
+        ],
+        "heading": 1.57
+      }
+    },
+    {
+      "id": "foe-horthval-t1f1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "bold",
+          "rank": "boss",
+          "skill": "regular",
+          "phases": [
+            {
+              "below": 0.6,
+              "shift": 1.2
+            },
+            {
+              "below": 0.3,
+              "aggressiveness": "relentless",
+              "shift": 1.2
+            }
+          ]
+        },
+        "speed": 0.635,
+        "meleeSeek": true,
+        "meleeCombo": false,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 2.55,
+            "strikeDamage": 30,
+            "strikeDur": 1.533,
+            "strikeContact": [
+              0.5217,
+              0.6087
+            ],
+            "figure": "foe-horthval-t1f1"
+          }
+        ],
+        "foe": {
+          "move": "chase",
+          "stomp": "bounce"
+        },
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.112,
+        "collideRadius": 0.42,
+        "collideHeight": 2.52,
+        "boss": {
+          "kind": "human",
+          "name": "Horthval",
+          "title": "",
+          "look": {
+            "tell": "#d9a84a",
+            "hazard": "#c8643a"
+          },
+          "seed": 1,
+          "first": 2,
+          "moves": {
+            "thunder-blow": {
+              "reach": 2.7,
+              "tell": {
+                "for": 1,
+                "says": "heaves the hammer off his shoulder and high over his horns; the floor shudders under him"
+              },
+              "hazards": [
+                {
+                  "shape": "ring",
+                  "from": 0.8,
+                  "to": 9,
+                  "band": 0.9,
+                  "rise": 0.7,
+                  "at": 1,
+                  "for": 1.1,
+                  "harm": 0.14
+                }
+              ],
+              "open": {
+                "at": 2.3,
+                "for": 1.8
+              },
+              "reads": "a front rolling along the floor from a blow: jump it as it comes, or be past its reach",
+              "id": "thunder-blow",
+              "says": "heaves the hammer off his shoulder and high over his horns; the floor shudders under him",
+              "pattern": "quake"
+            },
+            "skull-splitter": {
+              "reach": 2.7,
+              "tell": {
+                "for": 1.2,
+                "says": "draws the hammer back over his shoulder in both hands"
+              },
+              "hazards": [
+                {
+                  "shape": "line",
+                  "from": [
+                    0,
+                    0
+                  ],
+                  "to": [
+                    3.6,
+                    0
+                  ],
+                  "width": 2,
+                  "at": 1.2,
+                  "for": 0.3,
+                  "harm": 0.22
+                }
+              ],
+              "open": {
+                "at": 1.7,
+                "for": 1.4
+              },
+              "reads": "a swing at full height in front of it: back out of its reach, or behind it",
+              "id": "skull-splitter",
+              "says": "draws the hammer back over his shoulder in both hands",
+              "pattern": "cleave"
+            },
+            "broad-swing": {
+              "reach": 2.7,
+              "tell": {
+                "for": 1.1,
+                "says": "lets the hammer hang low and swings it round flat; the arc is marked"
+              },
+              "hazards": [
+                {
+                  "shape": "sweep",
+                  "from": -1.05,
+                  "to": 1.05,
+                  "beam": 0.16,
+                  "reach": 10,
+                  "at": 1.1,
+                  "for": 1.5,
+                  "harm": 0.22,
+                  "cover": true
+                }
+              ],
+              "open": {
+                "at": 2.8,
+                "for": 1.8
+              },
+              "reads": "a beam cut across the arc: behind cover, out of reach, or a dive through it as it passes",
+              "id": "broad-swing",
+              "says": "lets the hammer hang low and swings it round flat; the arc is marked",
+              "pattern": "sweep"
+            },
+            "mountain-fall": {
+              "reach": 9,
+              "tell": {
+                "for": 0.4,
+                "says": "strikes the stone over him; the ceiling cracks, and where it falls is marked"
+              },
+              "hazards": [
+                {
+                  "shape": "disc",
+                  "origin": "target",
+                  "c": [
+                    0,
+                    0
+                  ],
+                  "r": 1.9,
+                  "mark": 0.2,
+                  "at": 1.4,
+                  "for": 0.35,
+                  "harm": 0.15
+                },
+                {
+                  "shape": "disc",
+                  "origin": "target",
+                  "c": [
+                    2.6,
+                    2.2
+                  ],
+                  "r": 1.9,
+                  "mark": 0.45,
+                  "at": 1.65,
+                  "for": 0.35,
+                  "harm": 0.15
+                },
+                {
+                  "shape": "disc",
+                  "origin": "target",
+                  "c": [
+                    -2.4,
+                    1.8
+                  ],
+                  "r": 1.9,
+                  "mark": 0.7,
+                  "at": 1.9,
+                  "for": 0.35,
+                  "harm": 0.15
+                },
+                {
+                  "shape": "disc",
+                  "origin": "target",
+                  "c": [
+                    1.8,
+                    -2.6
+                  ],
+                  "r": 1.9,
+                  "mark": 0.95,
+                  "at": 2.15,
+                  "for": 0.35,
+                  "harm": 0.15
+                },
+                {
+                  "shape": "disc",
+                  "origin": "target",
+                  "c": [
+                    -2.2,
+                    -2.4
+                  ],
+                  "r": 1.9,
+                  "mark": 1.2,
+                  "at": 2.4,
+                  "for": 0.35,
+                  "harm": 0.15
+                }
+              ],
+              "open": {
+                "at": 2.8,
+                "for": 1.6
+              },
+              "reads": "landings marked one after another round the body: out of each mark in turn",
+              "id": "mountain-fall",
+              "says": "strikes the stone over him; the ceiling cracks, and where it falls is marked",
+              "pattern": "rain"
+            },
+            "earth-breaker": {
+              "reach": 2.7,
+              "tell": {
+                "for": 1.2,
+                "says": "raises the hammer in both hands and brings it down on the floor itself; the room rings before it breaks"
+              },
+              "hazards": [
+                {
+                  "shape": "ring",
+                  "from": 1,
+                  "to": 14,
+                  "band": 1.2,
+                  "rise": 1.1,
+                  "at": 1.2,
+                  "for": 1.4,
+                  "harm": 0.16
+                }
+              ],
+              "open": {
+                "at": 2.8,
+                "for": 1.6
+              },
+              "reads": "a toll rolling out across the room: jump it as it passes",
+              "id": "earth-breaker",
+              "says": "raises the hammer in both hands and brings it down on the floor itself; the room rings before it breaks",
+              "pattern": "toll"
+            }
+          },
+          "phases": [
+            {
+              "moves": {
+                "thunder-blow": 2,
+                "skull-splitter": 3,
+                "broad-swing": 2
+              },
+              "tempo": 2.4
+            },
+            {
+              "moves": {
+                "thunder-blow": 2,
+                "skull-splitter": 2,
+                "broad-swing": 2,
+                "mountain-fall": 2
+              },
+              "tempo": 2.1
+            },
+            {
+              "moves": {
+                "thunder-blow": 2,
+                "skull-splitter": 2,
+                "mountain-fall": 2,
+                "earth-breaker": 2
+              },
+              "tempo": 1.8
+            }
+          ],
+          "praetor": "horthval",
+          "arm": 3,
+          "closes": true,
+          "counts": true,
+          "marks": "none",
+          "recover": true,
+          "faces": 4,
+          "marked": [
+            "mountain-fall"
+          ],
+          "field": [
+            0.72,
+            0.72,
+            29.28,
+            29.28
+          ]
+        },
+        "meleeGiveUp": 0
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-horthval-t1f1",
+        "hittable": true,
+        "hp": 75,
+        "poise": 110,
+        "radius": 0.42,
+        "egg": {
+          "a": 0.588,
+          "c": 1.26,
+          "cz": 1.26
+        },
+        "hpBar": "none",
+        "targetRim": [
+          1,
+          0.86,
+          0.6
+        ],
+        "vanish": {
+          "is": "fade",
+          "linger": 2.5,
+          "die": "fall"
+        },
+        "scale": 1.4,
+        "hitTint": "#ff7a2a",
+        "collide": {
+          "a": 0.588,
+          "c": 1.26,
+          "cz": 1.26
+        },
+        "poiseRegen": 13,
+        "poiseDelay": 8.46
+      },
+      "transform": {
+        "pos": [
+          15,
+          23,
+          0.3
+        ],
+        "heading": -1.571
+      },
+      "dormant": true
+    }
+  ],
+  "camera": {
+    "rule": "follow",
+    "target": "hero",
+    "dist": 8.45,
+    "height": 2.948,
+    "lookH": 1.1,
+    "lead": 1.5,
+    "shoulder": 0.55,
+    "steer": "orbit",
+    "mouseLook": true,
+    "lockTrack": true
+  },
+  "events": {
+    "hud": [
+      {
+        "text": "W A S D  move · F  run · mouse / right stick  look · Space  roll · click  strike · I status",
+        "slot": "bottom",
+        "ttl": 12
+      }
+    ],
+    "inputs": [
+      {
+        "on": "key",
+        "key": "i",
+        "emit": {
+          "type": "status"
+        }
+      }
+    ],
+    "look": {
+      "name": "Ebon",
+      "title": "rise",
+      "tokens": {
+        "ink": "#e4dac4",
+        "panel": "#0b0a08",
+        "line": "#6a5a3c",
+        "accent": "#c9a64a",
+        "accent2": "#7d6f55",
+        "mid": "#9a8f7a",
+        "harm": "#e0603a",
+        "hp": "#9c2418",
+        "stamina": "#5f7f3c",
+        "mp": "#3f5f8f",
+        "xp": "#c9a64a",
+        "shield": "#a89f8a",
+        "boss": "#8a1c12"
+      },
+      "frame": "hairline",
+      "corner": "square",
+      "plate": "gradient",
+      "focus": "glow",
+      "motion": "ease",
+      "fills": "solid",
+      "case": "upper",
+      "halo": "shadow",
+      "transition": "fade",
+      "backdrop": "dim",
+      "material": "none",
+      "overlay": "vignette",
+      "stage": "none",
+      "icons": "line",
+      "ornaments": [
+        "ticks"
+      ],
+      "hud": "bare",
+      "progress": "bar",
+      "sounds": "crypt",
+      "from": "grim"
+    }
+  },
+  "lock": true,
+  "figureGrade": "play",
+  "manaHud": {
+    "rows": "events",
+    "theme": {
+      "name": "Ebon Spirits's look",
+      "from": {
+        "name": "Ebon",
+        "title": "rise",
+        "tokens": {
+          "ink": "#e4dac4",
+          "panel": "#0b0a08",
+          "line": "#6a5a3c",
+          "accent": "#c9a64a",
+          "accent2": "#7d6f55",
+          "mid": "#9a8f7a",
+          "harm": "#e0603a",
+          "hp": "#9c2418",
+          "stamina": "#5f7f3c",
+          "mp": "#3f5f8f",
+          "xp": "#c9a64a",
+          "shield": "#a89f8a",
+          "boss": "#8a1c12"
+        },
+        "frame": "hairline",
+        "corner": "square",
+        "plate": "gradient",
+        "focus": "glow",
+        "motion": "ease",
+        "fills": "solid",
+        "case": "upper",
+        "halo": "shadow",
+        "transition": "fade",
+        "backdrop": "dim",
+        "material": "none",
+        "overlay": "vignette",
+        "stage": "none",
+        "icons": "line",
+        "ornaments": [
+          "ticks"
+        ],
+        "hud": "bare",
+        "progress": "bar",
+        "sounds": "crypt",
+        "from": "grim"
+      }
+    },
+    "heroName": "Warrior"
+  }
+}

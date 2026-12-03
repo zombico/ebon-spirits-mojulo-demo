@@ -42,6 +42,13 @@
       "gate": {
         "completed": "ebon-spirits-level-barrow-0"
       }
+    },
+    {
+      "title": "The Watchtower",
+      "ref": "ebon-spirits-level-watchtower-0",
+      "gate": {
+        "completed": "ebon-spirits-level-deep-hall-0"
+      }
     }
   ],
   "music": {
@@ -60,7 +67,7 @@
   "shell": "play",
   "front": {
     "layout": "left",
-    "tagline": "Three Praetors hold the land. One knight goes to meet them.",
+    "tagline": "The Praetors hold the land. One knight goes to meet them.",
     "press": true,
     "menu": [
       "continue",
@@ -119,7 +126,8 @@
           "names": [
             "Svothrir",
             "Caillus",
-            "Volgoth"
+            "Volgoth",
+            "Horthval"
           ]
         },
         {
@@ -131,7 +139,7 @@
       ]
     },
     "end": {
-      "text": "The three Praetors who teach are fallen. Five more wait in the dark."
+      "text": "Four Praetors are fallen. Four more wait in the dark."
     }
   },
   "ui": {

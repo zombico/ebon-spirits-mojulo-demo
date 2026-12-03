@@ -23,7 +23,7 @@
       "lock": {
         "accent": "#a8401c"
       },
-      "seed": 1512843178
+      "seed": 472574463
     },
     "light": {
       "shade": 0.26
@@ -1360,7 +1360,7 @@
             }
           ]
         },
-        "speed": 0.732,
+        "speed": 0.721,
         "meleeSeek": true,
         "meleeCombo": false,
         "loadout": [
@@ -1379,7 +1379,7 @@
         ],
         "eye": 0,
         "step": 0.3,
-        "stride": 1.061,
+        "stride": 0.937,
         "collideRadius": 0.36,
         "collideHeight": 2.16,
         "boss": {
@@ -1525,18 +1525,19 @@
               "moves": {
                 "adder-thrust": 3,
                 "hide-sweep": 2,
-                "shield-drive": 1
+                "shield-drive": 1,
+                "serpent-spit": 1
               },
-              "tempo": 2.6
+              "tempo": 1.8
             },
             {
               "moves": {
                 "adder-thrust": 3,
                 "hide-sweep": 2,
-                "shield-drive": 1,
+                "shield-drive": 2,
                 "serpent-spit": 2
               },
-              "tempo": 2
+              "tempo": 1.4
             }
           ],
           "praetor": "volgoth",
