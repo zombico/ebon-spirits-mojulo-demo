@@ -23,7 +23,7 @@
       "lock": {
         "accent": "#a8401c"
       },
-      "seed": 316826765
+      "seed": 1512843178
     },
     "light": {
       "shade": 0.26
@@ -1545,7 +1545,7 @@
           "counts": true,
           "marks": "none",
           "recover": true,
-          "faces": 4,
+          "faces": 1.5,
           "marked": [
             "serpent-spit"
           ],
@@ -1565,9 +1565,9 @@
           "riposte": 0,
           "stamina": {
             "max": 100,
-            "cost": 34,
-            "regen": 20,
-            "break": 2.5
+            "cost": 50,
+            "regen": 10,
+            "break": 4
           }
         },
         "meleeGiveUp": 0
