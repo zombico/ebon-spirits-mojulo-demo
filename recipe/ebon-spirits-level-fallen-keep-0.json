@@ -38,7 +38,7 @@
       "lock": {
         "accent": "#8a1c1c"
       },
-      "seed": 1364289463
+      "seed": 1233324466
     }
   },
   "program": {
@@ -104,7 +104,7 @@
                 16,
                 0
               ],
-              "radius": 5.9
+              "radius": 6.4
             },
             "seals": [],
             "start": [
@@ -516,8 +516,8 @@
       "kind": "pillar",
       "room": "treasury",
       "at": [
-        19.2,
-        13.05
+        19.7,
+        12.8
       ],
       "facing": "+y"
     },
@@ -526,8 +526,8 @@
       "kind": "pillar",
       "room": "treasury",
       "at": [
-        4.8,
-        13.05
+        4.3,
+        12.8
       ],
       "facing": "+y"
     },
@@ -536,8 +536,8 @@
       "kind": "pillar",
       "room": "treasury",
       "at": [
-        19.2,
-        18.95
+        19.7,
+        19.2
       ],
       "facing": "+y"
     },
@@ -546,8 +546,8 @@
       "kind": "pillar",
       "room": "treasury",
       "at": [
-        4.8,
-        18.95
+        4.3,
+        19.2
       ],
       "facing": "+y"
     },
@@ -683,9 +683,9 @@
           "near": 10,
           "far": 15,
           "linger": 3,
-          "speed": 2.4,
-          "stride": 1.6,
-          "run": true,
+          "speed": 3,
+          "stride": 2,
+          "always": true,
           "drawn": "hero",
           "sheathed": "hero-sheathed"
         },
@@ -781,10 +781,11 @@
                   "cancel": 0.7727,
                   "travel": {
                     "kind": "step",
-                    "m": 0.3,
+                    "m": 0.4,
                     "wait": 0.1364
                   },
                   "damage": 1,
+                  "arc": 160,
                   "stamina": 18,
                   "poise": 14
                 },
@@ -800,10 +801,11 @@
                   "cancel": 0.7826,
                   "travel": {
                     "kind": "step",
-                    "m": 0.3,
+                    "m": 0.4,
                     "wait": 0.1304
                   },
                   "damage": 1.1,
+                  "arc": 200,
                   "stamina": 18,
                   "poise": 14
                 },
@@ -819,11 +821,12 @@
                   "cancel": 1,
                   "travel": {
                     "kind": "lunge",
-                    "m": 0.4,
+                    "m": 0.7,
                     "wait": 0.1154
                   },
                   "damage": 1.3,
                   "impact": 2,
+                  "arc": 200,
                   "stamina": 20,
                   "poise": 18
                 },
@@ -839,13 +842,14 @@
                   "cancel": 1,
                   "travel": {
                     "kind": "lunge",
-                    "m": 0.5,
+                    "m": 0.7,
                     "wait": 0.0769
                   },
                   "damage": 2.4,
                   "impact": 3.5,
                   "topple": true,
                   "cooldown": 0.3333,
+                  "arc": 110,
                   "stamina": 32,
                   "poise": 32
                 },
@@ -861,12 +865,13 @@
                   "cancel": 1,
                   "travel": {
                     "kind": "lunge",
-                    "m": 0.6,
+                    "m": 0.7,
                     "wait": 0.1071
                   },
                   "damage": 1.6,
                   "impact": 1.5,
                   "cooldown": 0.5,
+                  "arc": 60,
                   "stamina": 24,
                   "poise": 20
                 }
@@ -930,6 +935,7 @@
               ],
               "blend": 0.1,
               "rest": 0.6667,
+              "art": "inspired",
               "stamina": true,
               "poise": true,
               "offhand": "still"
@@ -950,10 +956,11 @@
               "cancel": 0.7727,
               "travel": {
                 "kind": "step",
-                "m": 0.3,
+                "m": 0.4,
                 "wait": 0.1364
               },
               "damage": 1,
+              "arc": 160,
               "stamina": 18,
               "poise": 14
             },
@@ -969,10 +976,11 @@
               "cancel": 0.7826,
               "travel": {
                 "kind": "step",
-                "m": 0.3,
+                "m": 0.4,
                 "wait": 0.1304
               },
               "damage": 1.1,
+              "arc": 200,
               "stamina": 18,
               "poise": 14
             },
@@ -988,11 +996,12 @@
               "cancel": 1,
               "travel": {
                 "kind": "lunge",
-                "m": 0.4,
+                "m": 0.7,
                 "wait": 0.1154
               },
               "damage": 1.3,
               "impact": 2,
+              "arc": 200,
               "stamina": 20,
               "poise": 18
             },
@@ -1008,13 +1017,14 @@
               "cancel": 1,
               "travel": {
                 "kind": "lunge",
-                "m": 0.5,
+                "m": 0.7,
                 "wait": 0.0769
               },
               "damage": 2.4,
               "impact": 3.5,
               "topple": true,
               "cooldown": 0.3333,
+              "arc": 110,
               "stamina": 32,
               "poise": 32
             },
@@ -1030,12 +1040,13 @@
               "cancel": 1,
               "travel": {
                 "kind": "lunge",
-                "m": 0.6,
+                "m": 0.7,
                 "wait": 0.1071
               },
               "damage": 1.6,
               "impact": 1.5,
               "cooldown": 0.5,
+              "arc": 60,
               "stamina": 24,
               "poise": 20
             }
@@ -1099,6 +1110,7 @@
           ],
           "blend": 0.1,
           "rest": 0.6667,
+          "art": "inspired",
           "stamina": true,
           "poise": true,
           "offhand": "still"
@@ -1728,7 +1740,7 @@
   "events": {
     "hud": [
       {
-        "text": "W A S D  move · Z  walk · mouse / right stick  look · Space  roll · click  strike · I status",
+        "text": "W A S D  move · F  run · mouse / right stick  look · Space  roll · click  strike · I status",
         "slot": "bottom",
         "ttl": 12
       }
